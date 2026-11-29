@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-11-28T21:16:58.007Z",
-  "generatedAtLabel": "2026/11/29 06:16",
+  "generatedAt": "2026-11-29T05:44:44.062Z",
+  "generatedAtLabel": "2026/11/29 14:44",
   "timezone": "Asia/Tokyo",
   "refreshAfterSeconds": 3600,
   "officialWebUrl": "https://vra-proj.web.app/races",
@@ -1007,6 +1007,18 @@
               "horseName": "マーメイドハウス【号】",
               "ownerName": "さば煮05",
               "jockeyName": "ポタジェ",
+              "previousRuns": [],
+              "firstCount": 0,
+              "secondCount": 0,
+              "thirdCount": 0
+            },
+            {
+              "frameNumber": 7,
+              "horseNumber": 15,
+              "horseId": "H000668",
+              "horseName": "カームトムキャット【号】",
+              "ownerName": "無作為無為",
+              "jockeyName": "Haru_0110",
               "previousRuns": [],
               "firstCount": 0,
               "secondCount": 0,
@@ -2956,7 +2968,7 @@
           "timeLabel": "21:10 - 22:10",
           "location": "",
           "description": "",
-          "status": "公開済",
+          "status": "出走表作成済",
           "officialManaged": true,
           "races": [
             {
@@ -2969,7 +2981,7 @@
               "condition": "予定開始時刻21:10。出走条件：未勝利馬（最大18頭 / 分割なし）。選定方法：賞金不問の【完全抽選】。1馬主の出走頭数4頭まで。1着獲得賞金400万。寿命の進み：出走で 1（勝利時は 2）。",
               "firstPrize": 400,
               "displayCondition": "桜坂競馬場 / コース2（芝・2000m） / 予定開始時刻21:10。出走条件：未勝利馬（最大18頭 / 分割なし）。選定方法：賞金不問の【完全抽選】。1馬主の出走頭数4頭まで。1着獲得賞金400万。寿命の進み：出走で 1（勝利時は 2）。",
-              "status": "公開済"
+              "status": "出走表作成済"
             },
             {
               "raceId": "R02",
@@ -2981,7 +2993,7 @@
               "condition": "予定開始時刻21:30。出走条件：未勝利馬（最大18頭 / 分割なし）。選定方法：賞金不問の【完全抽選】。1馬主の出走頭数4頭まで。1着獲得賞金400万。寿命の進み：出走で 1（勝利時は 2）。",
               "firstPrize": 400,
               "displayCondition": "桜坂競馬場 / コース4（ダート・1800m） / 予定開始時刻21:30。出走条件：未勝利馬（最大18頭 / 分割なし）。選定方法：賞金不問の【完全抽選】。1馬主の出走頭数4頭まで。1着獲得賞金400万。寿命の進み：出走で 1（勝利時は 2）。",
-              "status": "公開済"
+              "status": "出走表作成済"
             },
             {
               "raceId": "R03",
@@ -2993,7 +3005,7 @@
               "condition": "予定開始時刻21:50。出走条件：なし（最大18頭 / 分割なし）。選定方法：賞金順抽選。1馬主の出走頭数4頭まで。1着獲得賞金3600万。寿命の進み：出走で 2（勝利時は3）。",
               "firstPrize": 3600,
               "displayCondition": "桜坂競馬場 / コース2（芝・2000m） / 予定開始時刻21:50。出走条件：なし（最大18頭 / 分割なし）。選定方法：賞金順抽選。1馬主の出走頭数4頭まで。1着獲得賞金3600万。寿命の進み：出走で 2（勝利時は3）。",
-              "status": "公開済"
+              "status": "出走表作成済"
             }
           ]
         },
