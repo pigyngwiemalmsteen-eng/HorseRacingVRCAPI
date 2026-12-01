@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-11-30T15:44:41.497Z",
-  "generatedAtLabel": "2026/12/01 00:44",
+  "generatedAt": "2026-12-01T15:44:43.837Z",
+  "generatedAtLabel": "2026/12/02 00:44",
   "timezone": "Asia/Tokyo",
   "refreshAfterSeconds": 3600,
   "officialWebUrl": "https://vra-proj.web.app/races",
@@ -2805,8 +2805,8 @@
       "dateLabel": "12月1日（火）",
       "dayNumber": "1",
       "weekday": "火",
-      "isToday": true,
-      "isPast": false,
+      "isToday": false,
+      "isPast": true,
       "eventSummary": "予定なし",
       "events": []
     },
@@ -2816,7 +2816,7 @@
       "dateLabel": "12月2日（水）",
       "dayNumber": "2",
       "weekday": "水",
-      "isToday": false,
+      "isToday": true,
       "isPast": false,
       "eventSummary": "21:10 - 22:40 12月2日〇【平安競馬場】OPドラミちゃん御生誕記念 他3レース ほか1件",
       "events": [
