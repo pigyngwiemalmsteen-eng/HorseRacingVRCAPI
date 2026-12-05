@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-04T21:31:57.616Z",
-  "generatedAtLabel": "2026/12/05 06:31",
+  "generatedAt": "2026-12-05T14:44:41.077Z",
+  "generatedAtLabel": "2026/12/05 23:44",
   "timezone": "Asia/Tokyo",
   "refreshAfterSeconds": 3600,
   "officialWebUrl": "https://vra-proj.web.app/races",
@@ -61,7 +61,7 @@
               ],
               "firstCount": 0,
               "secondCount": 0,
-              "thirdCount": 2
+              "thirdCount": 3
             },
             {
               "frameNumber": 1,
@@ -242,7 +242,7 @@
                 }
               ],
               "firstCount": 0,
-              "secondCount": 2,
+              "secondCount": 3,
               "thirdCount": 1
             },
             {
@@ -278,7 +278,7 @@
                   "last3F": "32秒57"
                 }
               ],
-              "firstCount": 0,
+              "firstCount": 1,
               "secondCount": 0,
               "thirdCount": 1
             },
