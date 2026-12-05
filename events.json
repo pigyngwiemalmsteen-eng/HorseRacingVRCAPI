@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-05T14:44:41.077Z",
-  "generatedAtLabel": "2026/12/05 23:44",
+  "generatedAt": "2026-12-05T15:44:41.190Z",
+  "generatedAtLabel": "2026/12/06 00:44",
   "timezone": "Asia/Tokyo",
   "refreshAfterSeconds": 3600,
   "officialWebUrl": "https://vra-proj.web.app/races",
@@ -469,7 +469,7 @@
               "ownerName": "OoまるoO",
               "jockeyName": "OoまるoO",
               "previousRuns": [],
-              "firstCount": 0,
+              "firstCount": 1,
               "secondCount": 0,
               "thirdCount": 0
             },
@@ -507,7 +507,7 @@
                 }
               ],
               "firstCount": 0,
-              "secondCount": 0,
+              "secondCount": 1,
               "thirdCount": 1
             },
             {
@@ -520,7 +520,7 @@
               "previousRuns": [],
               "firstCount": 0,
               "secondCount": 0,
-              "thirdCount": 0
+              "thirdCount": 1
             },
             {
               "frameNumber": 4,
@@ -1003,7 +1003,7 @@
                 }
               ],
               "firstCount": 0,
-              "secondCount": 1,
+              "secondCount": 2,
               "thirdCount": 0
             },
             {
@@ -1031,7 +1031,7 @@
                   "last3F": "33秒20"
                 }
               ],
-              "firstCount": 0,
+              "firstCount": 1,
               "secondCount": 1,
               "thirdCount": 0
             },
@@ -1091,7 +1091,7 @@
               ],
               "firstCount": 0,
               "secondCount": 0,
-              "thirdCount": 4
+              "thirdCount": 5
             },
             {
               "frameNumber": 6,
@@ -2849,8 +2849,8 @@
       "dateLabel": "12月5日（土）",
       "dayNumber": "5",
       "weekday": "土",
-      "isToday": true,
-      "isPast": false,
+      "isToday": false,
+      "isPast": true,
       "eventSummary": "21:10 - 22:40 12月5日〇【平安競馬場】G2 極月賞 他3レース",
       "events": [
         {
@@ -2921,7 +2921,7 @@
       "dateLabel": "12月6日（日）",
       "dayNumber": "6",
       "weekday": "日",
-      "isToday": false,
+      "isToday": true,
       "isPast": false,
       "eventSummary": "21:10 - 22:40 12月6日〇【平安競馬場】G3 冬夜賞 他3レース",
       "events": [
