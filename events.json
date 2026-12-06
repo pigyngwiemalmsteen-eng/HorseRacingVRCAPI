@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-06T05:44:42.578Z",
-  "generatedAtLabel": "2026/12/06 14:44",
+  "generatedAt": "2026-12-06T15:44:42.691Z",
+  "generatedAtLabel": "2026/12/07 00:44",
   "timezone": "Asia/Tokyo",
   "refreshAfterSeconds": 3600,
   "officialWebUrl": "https://vra-proj.web.app/races",
@@ -1458,253 +1458,6 @@
   "visibleDayCount": 28,
   "days": [
     {
-      "dateKey": "2026-11-02",
-      "displayDate": "2026.11.02",
-      "dateLabel": "11月2日（月）",
-      "dayNumber": "2",
-      "weekday": "月",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "予定なし",
-      "events": []
-    },
-    {
-      "dateKey": "2026-11-03",
-      "displayDate": "2026.11.03",
-      "dateLabel": "11月3日（火）",
-      "dayNumber": "3",
-      "weekday": "火",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "予定なし",
-      "events": []
-    },
-    {
-      "dateKey": "2026-11-04",
-      "displayDate": "2026.11.04",
-      "dateLabel": "11月4日（水）",
-      "dayNumber": "4",
-      "weekday": "水",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "21:30 - 22:00 11月4日〇未勝利戦トンキョー競馬場 ほか2件",
-      "events": [
-        {
-          "calendarEventId": "",
-          "eventId": "20261104_1",
-          "title": "11月4日〇未勝利戦トンキョー競馬場",
-          "timeLabel": "21:30 - 22:00",
-          "location": "",
-          "description": "",
-          "status": "公開済",
-          "officialManaged": true,
-          "races": [
-            {
-              "raceId": "R01",
-              "raceNo": "1R",
-              "raceName": "〇11月4日未勝利戦(別定A)トンキョー2400",
-              "grade": "未勝利",
-              "track": "坂芝",
-              "course": "コース1",
-              "condition": "予定開始時刻21:30。最大出走頭数18頭。分割あり。馬条件：仮想中央競馬で一着を取った事ない馬。一着獲得賞金400万。",
-              "firstPrize": 400,
-              "displayCondition": "坂芝 / コース1 / 予定開始時刻21:30。最大出走頭数18頭。分割あり。馬条件：仮想中央競馬で一着を取った事ない馬。一着獲得賞金400万。",
-              "status": "公開済"
-            }
-          ]
-        },
-        {
-          "calendarEventId": "69fihl96vgt1mvemka8kqjtigk@google.com",
-          "eventId": "",
-          "title": "定期交流会",
-          "timeLabel": "22:00 - 23:00",
-          "location": "",
-          "description": "",
-          "status": "",
-          "officialManaged": false,
-          "races": []
-        },
-        {
-          "calendarEventId": "",
-          "eventId": "20261104",
-          "title": "11月4日〇OP戦トンキョー競馬場",
-          "timeLabel": "22:00 - 22:30",
-          "location": "",
-          "description": "",
-          "status": "公開済",
-          "officialManaged": true,
-          "races": [
-            {
-              "raceId": "R01",
-              "raceNo": "2R",
-              "raceName": "〇OP(別定A)落葉ステークストンキョー2400",
-              "grade": "OP(別定A)",
-              "track": "坂芝",
-              "course": "コース1",
-              "condition": "予定開始時刻22:00。最大出走頭数18頭。賞金順で出走抽選。分割なし。馬条件：なし。抽選に外れた場合同日の未勝利戦へ登録できます。一着獲得賞金800万。",
-              "firstPrize": 800,
-              "displayCondition": "坂芝 / コース1 / 予定開始時刻22:00。最大出走頭数18頭。賞金順で出走抽選。分割なし。馬条件：なし。抽選に外れた場合同日の未勝利戦へ登録できます。一着獲得賞金800万。",
-              "status": "公開済"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "dateKey": "2026-11-05",
-      "displayDate": "2026.11.05",
-      "dateLabel": "11月5日（木）",
-      "dayNumber": "5",
-      "weekday": "木",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "予定なし",
-      "events": []
-    },
-    {
-      "dateKey": "2026-11-06",
-      "displayDate": "2026.11.06",
-      "dateLabel": "11月6日（金）",
-      "dayNumber": "6",
-      "weekday": "金",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "21:00 - 22:00 初心者向け交流会",
-      "events": [
-        {
-          "calendarEventId": "014ino7fbmq8pa49q9erhlcgk2@google.com",
-          "eventId": "",
-          "title": "初心者向け交流会",
-          "timeLabel": "21:00 - 22:00",
-          "location": "",
-          "description": "",
-          "status": "",
-          "officialManaged": false,
-          "races": []
-        }
-      ]
-    },
-    {
-      "dateKey": "2026-11-07",
-      "displayDate": "2026.11.07",
-      "dateLabel": "11月7日（土）",
-      "dayNumber": "7",
-      "weekday": "土",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "21:30 - 22:00 11月7日〇未勝利戦ケンターキー競馬場 ほか1件",
-      "events": [
-        {
-          "calendarEventId": "",
-          "eventId": "20261107_1",
-          "title": "11月7日〇未勝利戦ケンターキー競馬場",
-          "timeLabel": "21:30 - 22:00",
-          "location": "",
-          "description": "",
-          "status": "公開済",
-          "officialManaged": true,
-          "races": [
-            {
-              "raceId": "R01",
-              "raceNo": "1R",
-              "raceName": "〇11月7日未勝利戦(別定A) ケンターキー1600",
-              "grade": "未勝利",
-              "track": "ダート",
-              "course": "コース2",
-              "condition": "予定開始時刻21:30。最大出走頭数18頭。分割あり。馬条件：仮想中央競馬で一着を取った事ない馬。一着獲得賞金400万。",
-              "firstPrize": 400,
-              "displayCondition": "ダート / コース2 / 予定開始時刻21:30。最大出走頭数18頭。分割あり。馬条件：仮想中央競馬で一着を取った事ない馬。一着獲得賞金400万。",
-              "status": "公開済"
-            }
-          ]
-        },
-        {
-          "calendarEventId": "",
-          "eventId": "20261107",
-          "title": "11月7日〇OP戦ケンターキー競馬場",
-          "timeLabel": "22:00 - 22:30",
-          "location": "",
-          "description": "",
-          "status": "公開済",
-          "officialManaged": true,
-          "races": [
-            {
-              "raceId": "R01",
-              "raceNo": "2R",
-              "raceName": "〇OP(別定A)とりのいち記念 ケンターキー1600",
-              "grade": "OP(別定A)",
-              "track": "ダート",
-              "course": "コース2",
-              "condition": "予定開始時刻22:00。最大出走頭数18頭。賞金順で出走抽選。分割なし。馬条件：なし。抽選に外れた場合同日の未勝利戦へ登録できます。一着獲得賞金800万。",
-              "firstPrize": 800,
-              "displayCondition": "ダート / コース2 / 予定開始時刻22:00。最大出走頭数18頭。賞金順で出走抽選。分割なし。馬条件：なし。抽選に外れた場合同日の未勝利戦へ登録できます。一着獲得賞金800万。",
-              "status": "公開済"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "dateKey": "2026-11-08",
-      "displayDate": "2026.11.08",
-      "dateLabel": "11月8日（日）",
-      "dayNumber": "8",
-      "weekday": "日",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "21:30 - 22:00 11月8日〇未勝利戦トンキョー競馬場 ほか1件",
-      "events": [
-        {
-          "calendarEventId": "",
-          "eventId": "20261108_1",
-          "title": "11月8日〇未勝利戦トンキョー競馬場",
-          "timeLabel": "21:30 - 22:00",
-          "location": "",
-          "description": "",
-          "status": "公開済",
-          "officialManaged": true,
-          "races": [
-            {
-              "raceId": "R01",
-              "raceNo": "1R",
-              "raceName": "〇11月8日未勝利戦(別定A)トンキョー2000",
-              "grade": "未勝利",
-              "track": "坂芝",
-              "course": "コース2",
-              "condition": "予定開始時刻21:30。最大出走頭数18頭。分割あり。馬条件：仮想中央競馬で一着を取った事ない馬。一着獲得賞金400万。",
-              "firstPrize": 400,
-              "displayCondition": "坂芝 / コース2 / 予定開始時刻21:30。最大出走頭数18頭。分割あり。馬条件：仮想中央競馬で一着を取った事ない馬。一着獲得賞金400万。",
-              "status": "公開済"
-            }
-          ]
-        },
-        {
-          "calendarEventId": "",
-          "eventId": "20261108",
-          "title": "11月8日〇G2戦トンキョー競馬場",
-          "timeLabel": "22:00 - 22:30",
-          "location": "",
-          "description": "",
-          "status": "公開済",
-          "officialManaged": true,
-          "races": [
-            {
-              "raceId": "R01",
-              "raceNo": "2R",
-              "raceName": "〇G2(別定C) ダイヤモンドリリーステークストンキョー2000",
-              "grade": "G2(別定C)",
-              "track": "坂芝",
-              "course": "コース2",
-              "condition": "予定開始時刻22:00。最大出走頭数18頭。賞金順で出走抽選。分割なし。馬条件：なし。抽選に外れた場合同日の未勝利戦へ登録できます。一着獲得賞金4400万。",
-              "firstPrize": 4400,
-              "displayCondition": "坂芝 / コース2 / 予定開始時刻22:00。最大出走頭数18頭。賞金順で出走抽選。分割なし。馬条件：なし。抽選に外れた場合同日の未勝利戦へ登録できます。一着獲得賞金4400万。",
-              "status": "公開済"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "dateKey": "2026-11-09",
       "displayDate": "2026.11.09",
       "dateLabel": "11月9日（月）",
@@ -2746,8 +2499,8 @@
       "dateLabel": "12月6日（日）",
       "dayNumber": "6",
       "weekday": "日",
-      "isToday": true,
-      "isPast": false,
+      "isToday": false,
+      "isPast": true,
       "eventSummary": "21:10 - 22:40 12月6日〇【平安競馬場】G3 冬夜賞 他3レース",
       "events": [
         {
@@ -2818,7 +2571,7 @@
       "dateLabel": "12月7日（月）",
       "dayNumber": "7",
       "weekday": "月",
-      "isToday": false,
+      "isToday": true,
       "isPast": false,
       "eventSummary": "予定なし",
       "events": []
@@ -4131,6 +3884,107 @@
       "displayDate": "2027.01.24",
       "dateLabel": "1月24日（日）",
       "dayNumber": "24",
+      "weekday": "日",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "予定なし",
+      "events": []
+    },
+    {
+      "dateKey": "2027-01-25",
+      "displayDate": "2027.01.25",
+      "dateLabel": "1月25日（月）",
+      "dayNumber": "25",
+      "weekday": "月",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "予定なし",
+      "events": []
+    },
+    {
+      "dateKey": "2027-01-26",
+      "displayDate": "2027.01.26",
+      "dateLabel": "1月26日（火）",
+      "dayNumber": "26",
+      "weekday": "火",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "予定なし",
+      "events": []
+    },
+    {
+      "dateKey": "2027-01-27",
+      "displayDate": "2027.01.27",
+      "dateLabel": "1月27日（水）",
+      "dayNumber": "27",
+      "weekday": "水",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "22:00 - 23:00 定期交流会",
+      "events": [
+        {
+          "calendarEventId": "69fihl96vgt1mvemka8kqjtigk@google.com",
+          "eventId": "",
+          "title": "定期交流会",
+          "timeLabel": "22:00 - 23:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": false,
+          "races": []
+        }
+      ]
+    },
+    {
+      "dateKey": "2027-01-28",
+      "displayDate": "2027.01.28",
+      "dateLabel": "1月28日（木）",
+      "dayNumber": "28",
+      "weekday": "木",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "予定なし",
+      "events": []
+    },
+    {
+      "dateKey": "2027-01-29",
+      "displayDate": "2027.01.29",
+      "dateLabel": "1月29日（金）",
+      "dayNumber": "29",
+      "weekday": "金",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "21:00 - 22:00 初心者向け交流会",
+      "events": [
+        {
+          "calendarEventId": "014ino7fbmq8pa49q9erhlcgk2@google.com",
+          "eventId": "",
+          "title": "初心者向け交流会",
+          "timeLabel": "21:00 - 22:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": false,
+          "races": []
+        }
+      ]
+    },
+    {
+      "dateKey": "2027-01-30",
+      "displayDate": "2027.01.30",
+      "dateLabel": "1月30日（土）",
+      "dayNumber": "30",
+      "weekday": "土",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "予定なし",
+      "events": []
+    },
+    {
+      "dateKey": "2027-01-31",
+      "displayDate": "2027.01.31",
+      "dateLabel": "1月31日（日）",
+      "dayNumber": "31",
       "weekday": "日",
       "isToday": false,
       "isPast": false,
