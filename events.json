@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-11T21:44:40.547Z",
-  "generatedAtLabel": "2026/12/12 06:44",
+  "generatedAt": "2026-12-11T22:44:42.694Z",
+  "generatedAtLabel": "2026/12/12 07:44",
   "timezone": "Asia/Tokyo",
   "refreshAfterSeconds": 3600,
   "officialWebUrl": "https://vra-proj.web.app/races",
@@ -29,6 +29,79 @@
             {
               "frameNumber": 1,
               "horseNumber": 1,
+              "horseId": "H000657",
+              "horseName": "ステラヴェントゥス【号】",
+              "ownerName": "inブリ",
+              "jockeyName": "小雨xiaoyu",
+              "previousRuns": [],
+              "firstCount": 0,
+              "secondCount": 0,
+              "thirdCount": 0
+            },
+            {
+              "frameNumber": 2,
+              "horseNumber": 2,
+              "horseId": "H000653",
+              "horseName": "SeekRosario豊【号】",
+              "ownerName": "RenNeko12",
+              "jockeyName": "RenNeko12",
+              "previousRuns": [
+                {
+                  "eventId": "20261209",
+                  "raceId": "R01",
+                  "raceName": "未勝利戦《ダート》",
+                  "grade": "未勝利",
+                  "finishPosition": 12,
+                  "last3F": "32秒73"
+                },
+                {
+                  "eventId": "20261206",
+                  "raceId": "R01",
+                  "raceName": "未勝利戦《芝》",
+                  "grade": "未勝利",
+                  "finishPosition": 6,
+                  "last3F": "30秒98"
+                },
+                {
+                  "eventId": "20261205",
+                  "raceId": "R04",
+                  "raceName": "未勝利戦《芝》",
+                  "grade": "未勝利",
+                  "finishPosition": 17,
+                  "last3F": "32秒20"
+                }
+              ],
+              "firstCount": 0,
+              "secondCount": 0,
+              "thirdCount": 0
+            },
+            {
+              "frameNumber": 3,
+              "horseNumber": 3,
+              "horseId": "H000766",
+              "horseName": "エライコッチャ【号】",
+              "ownerName": "OoまるoO",
+              "jockeyName": "OoまるoO",
+              "previousRuns": [],
+              "firstCount": 0,
+              "secondCount": 0,
+              "thirdCount": 0
+            },
+            {
+              "frameNumber": 4,
+              "horseNumber": 4,
+              "horseId": "H000731",
+              "horseName": "カリュドーン★★★【号】",
+              "ownerName": "とりとりのすけたろ",
+              "jockeyName": "Haru_0110",
+              "previousRuns": [],
+              "firstCount": 0,
+              "secondCount": 0,
+              "thirdCount": 0
+            },
+            {
+              "frameNumber": 5,
+              "horseNumber": 5,
               "horseId": "H000714",
               "horseName": "セーヴオルフェリア【号】",
               "ownerName": "Annulaire",
@@ -64,7 +137,144 @@
               "thirdCount": 1
             },
             {
+              "frameNumber": 6,
+              "horseNumber": 6,
+              "horseId": "H000767",
+              "horseName": "アッシュキャット★【号】",
+              "ownerName": "ぎんねこ851",
+              "jockeyName": "東雲れいあ",
+              "previousRuns": [],
+              "firstCount": 0,
+              "secondCount": 0,
+              "thirdCount": 0
+            },
+            {
+              "frameNumber": 7,
+              "horseNumber": 7,
+              "horseId": "H000602",
+              "horseName": "ムーンクロス【号】",
+              "ownerName": "桜月ミヅキ",
+              "jockeyName": "Nele-san",
+              "previousRuns": [
+                {
+                  "eventId": "20261205",
+                  "raceId": "R04",
+                  "raceName": "未勝利戦《芝》",
+                  "grade": "未勝利",
+                  "finishPosition": 13,
+                  "last3F": "31秒98"
+                },
+                {
+                  "eventId": "20261121",
+                  "raceId": "R01",
+                  "raceName": "〇11月21日未勝利戦(別定A)《芝》",
+                  "grade": "未勝利",
+                  "finishPosition": 6,
+                  "last3F": "33秒74"
+                },
+                {
+                  "eventId": "20261114",
+                  "raceId": "R01",
+                  "raceName": "〇OP(別定B) マカレル賞 トンキョー1600",
+                  "grade": "OP(別定B)",
+                  "finishPosition": 13,
+                  "last3F": ""
+                }
+              ],
+              "firstCount": 0,
+              "secondCount": 0,
+              "thirdCount": 0
+            },
+            {
+              "frameNumber": 8,
+              "horseNumber": 8,
+              "horseId": "H000547",
+              "horseName": "ルチカホワイトレイ【号】",
+              "ownerName": "YuyaKuga",
+              "jockeyName": "YuyaKuga",
+              "previousRuns": [
+                {
+                  "eventId": "20261209",
+                  "raceId": "R04",
+                  "raceName": "未勝利戦《芝》",
+                  "grade": "未勝利",
+                  "finishPosition": 6,
+                  "last3F": "30秒76"
+                },
+                {
+                  "eventId": "20261202",
+                  "raceId": "R01-B",
+                  "raceName": "未勝利戦《芝》 B組",
+                  "grade": "未勝利",
+                  "finishPosition": 8,
+                  "last3F": "32秒43"
+                },
+                {
+                  "eventId": "20261128",
+                  "raceId": "R04",
+                  "raceName": "〇11月28日G3(別定B)ブラックフライデーステークス《芝》",
+                  "grade": "G3(別定B)",
+                  "finishPosition": 9,
+                  "last3F": "31秒54"
+                }
+              ],
+              "firstCount": 0,
+              "secondCount": 0,
+              "thirdCount": 2
+            }
+          ]
+        },
+        {
+          "eventId": "20261212",
+          "raceId": "R01-B",
+          "raceNumber": 1,
+          "raceNo": "1R",
+          "raceName": "未勝利戦《芝》 B組",
+          "grade": "未勝利",
+          "track": "平安競馬場",
+          "course": "コース3（芝・3000m）",
+          "condition": "予定開始時刻21:10。出走条件：未勝利馬（最大18頭 / 分割あり/別定A）。1馬主の出走頭数4頭まで。1着獲得賞金400万。寿命の進み：出走で 1（勝利時は 2）。予定開始時刻は前後する可能性があります。時間に余裕をもってイベントに来てください！",
+          "firstPrize": 400,
+          "entries": [
+            {
               "frameNumber": 1,
+              "horseNumber": 1,
+              "horseId": "H000569",
+              "horseName": "レーゲンタイガー§【号】",
+              "ownerName": "雨乃ユウ",
+              "jockeyName": "Sirius.S",
+              "previousRuns": [
+                {
+                  "eventId": "20261209",
+                  "raceId": "R02",
+                  "raceName": "OP 大雪ハンデキャップ《芝》",
+                  "grade": "OP(別定B)",
+                  "finishPosition": 6,
+                  "last3F": "32秒38"
+                },
+                {
+                  "eventId": "20261206",
+                  "raceId": "R01",
+                  "raceName": "未勝利戦《芝》",
+                  "grade": "未勝利",
+                  "finishPosition": 13,
+                  "last3F": "32秒04"
+                },
+                {
+                  "eventId": "20261205",
+                  "raceId": "R04",
+                  "raceName": "未勝利戦《芝》",
+                  "grade": "未勝利",
+                  "finishPosition": 11,
+                  "last3F": "31秒66"
+                }
+              ],
+              "firstCount": 0,
+              "secondCount": 0,
+              "thirdCount": 1
+            },
+            {
+              "frameNumber": 2,
               "horseNumber": 2,
               "horseId": "H000343",
               "horseName": "メデタイコウテイ★★★【号】",
@@ -101,259 +311,8 @@
               "thirdCount": 0
             },
             {
-              "frameNumber": 2,
-              "horseNumber": 3,
-              "horseId": "H000766",
-              "horseName": "エライコッチャ【号】",
-              "ownerName": "OoまるoO",
-              "jockeyName": "OoまるoO",
-              "previousRuns": [],
-              "firstCount": 0,
-              "secondCount": 0,
-              "thirdCount": 0
-            },
-            {
-              "frameNumber": 2,
-              "horseNumber": 4,
-              "horseId": "H000602",
-              "horseName": "ムーンクロス【号】",
-              "ownerName": "桜月ミヅキ",
-              "jockeyName": "Nele-san",
-              "previousRuns": [
-                {
-                  "eventId": "20261205",
-                  "raceId": "R04",
-                  "raceName": "未勝利戦《芝》",
-                  "grade": "未勝利",
-                  "finishPosition": 13,
-                  "last3F": "31秒98"
-                },
-                {
-                  "eventId": "20261121",
-                  "raceId": "R01",
-                  "raceName": "〇11月21日未勝利戦(別定A)《芝》",
-                  "grade": "未勝利",
-                  "finishPosition": 6,
-                  "last3F": "33秒74"
-                },
-                {
-                  "eventId": "20261114",
-                  "raceId": "R01",
-                  "raceName": "〇OP(別定B) マカレル賞 トンキョー1600",
-                  "grade": "OP(別定B)",
-                  "finishPosition": 13,
-                  "last3F": ""
-                }
-              ],
-              "firstCount": 0,
-              "secondCount": 0,
-              "thirdCount": 0
-            },
-            {
-              "frameNumber": 3,
-              "horseNumber": 5,
-              "horseId": "H000657",
-              "horseName": "ステラヴェントゥス【号】",
-              "ownerName": "inブリ",
-              "jockeyName": "小雨xiaoyu",
-              "previousRuns": [],
-              "firstCount": 0,
-              "secondCount": 0,
-              "thirdCount": 0
-            },
-            {
-              "frameNumber": 3,
-              "horseNumber": 6,
-              "horseId": "H000767",
-              "horseName": "アッシュキャット★【号】",
-              "ownerName": "ぎんねこ851",
-              "jockeyName": "東雲れいあ",
-              "previousRuns": [],
-              "firstCount": 0,
-              "secondCount": 0,
-              "thirdCount": 0
-            },
-            {
-              "frameNumber": 4,
-              "horseNumber": 7,
-              "horseId": "H000653",
-              "horseName": "SeekRosario豊【号】",
-              "ownerName": "RenNeko12",
-              "jockeyName": "RenNeko12",
-              "previousRuns": [
-                {
-                  "eventId": "20261209",
-                  "raceId": "R01",
-                  "raceName": "未勝利戦《ダート》",
-                  "grade": "未勝利",
-                  "finishPosition": 12,
-                  "last3F": "32秒73"
-                },
-                {
-                  "eventId": "20261206",
-                  "raceId": "R01",
-                  "raceName": "未勝利戦《芝》",
-                  "grade": "未勝利",
-                  "finishPosition": 6,
-                  "last3F": "30秒98"
-                },
-                {
-                  "eventId": "20261205",
-                  "raceId": "R04",
-                  "raceName": "未勝利戦《芝》",
-                  "grade": "未勝利",
-                  "finishPosition": 17,
-                  "last3F": "32秒20"
-                }
-              ],
-              "firstCount": 0,
-              "secondCount": 0,
-              "thirdCount": 0
-            },
-            {
-              "frameNumber": 4,
-              "horseNumber": 8,
-              "horseId": "H000547",
-              "horseName": "ルチカホワイトレイ【号】",
-              "ownerName": "YuyaKuga",
-              "jockeyName": "YuyaKuga",
-              "previousRuns": [
-                {
-                  "eventId": "20261209",
-                  "raceId": "R04",
-                  "raceName": "未勝利戦《芝》",
-                  "grade": "未勝利",
-                  "finishPosition": 6,
-                  "last3F": "30秒76"
-                },
-                {
-                  "eventId": "20261202",
-                  "raceId": "R01-B",
-                  "raceName": "未勝利戦《芝》 B組",
-                  "grade": "未勝利",
-                  "finishPosition": 8,
-                  "last3F": "32秒43"
-                },
-                {
-                  "eventId": "20261128",
-                  "raceId": "R04",
-                  "raceName": "〇11月28日G3(別定B)ブラックフライデーステークス《芝》",
-                  "grade": "G3(別定B)",
-                  "finishPosition": 9,
-                  "last3F": "31秒54"
-                }
-              ],
-              "firstCount": 0,
-              "secondCount": 0,
-              "thirdCount": 2
-            },
-            {
-              "frameNumber": 5,
-              "horseNumber": 9,
-              "horseId": "H000731",
-              "horseName": "カリュドーン★★★【号】",
-              "ownerName": "とりとりのすけたろ",
-              "jockeyName": "Haru_0110",
-              "previousRuns": [],
-              "firstCount": 0,
-              "secondCount": 0,
-              "thirdCount": 0
-            }
-          ]
-        },
-        {
-          "eventId": "20261212",
-          "raceId": "R01-B",
-          "raceNumber": 1,
-          "raceNo": "1R",
-          "raceName": "未勝利戦《芝》 B組",
-          "grade": "未勝利",
-          "track": "平安競馬場",
-          "course": "コース3（芝・3000m）",
-          "condition": "予定開始時刻21:10。出走条件：未勝利馬（最大18頭 / 分割あり/別定A）。1馬主の出走頭数4頭まで。1着獲得賞金400万。寿命の進み：出走で 1（勝利時は 2）。予定開始時刻は前後する可能性があります。時間に余裕をもってイベントに来てください！",
-          "firstPrize": 400,
-          "entries": [
-            {
-              "frameNumber": 1,
-              "horseNumber": 1,
-              "horseId": "H000763",
-              "horseName": "アルファー努【号】",
-              "ownerName": "MiYaBi_o_o",
-              "jockeyName": "MiYaBi_o_o",
-              "previousRuns": [],
-              "firstCount": 0,
-              "secondCount": 0,
-              "thirdCount": 0
-            },
-            {
-              "frameNumber": 2,
-              "horseNumber": 2,
-              "horseId": "H000585",
-              "horseName": "ScoopRuler★★★【号】",
-              "ownerName": "なぎっちゅ。",
-              "jockeyName": "雨乃ユウ",
-              "previousRuns": [
-                {
-                  "eventId": "20261209",
-                  "raceId": "R02",
-                  "raceName": "OP 大雪ハンデキャップ《芝》",
-                  "grade": "OP(別定B)",
-                  "finishPosition": 12,
-                  "last3F": "30秒89"
-                },
-                {
-                  "eventId": "20261122",
-                  "raceId": "R02",
-                  "raceName": "〇11月22日未勝利戦(別定A)《芝》",
-                  "grade": "未勝利",
-                  "finishPosition": 4,
-                  "last3F": "32秒75"
-                },
-                {
-                  "eventId": "20261107_1",
-                  "raceId": "R01",
-                  "raceName": "〇11月7日未勝利戦(別定A) ケンターキー1600",
-                  "grade": "未勝利",
-                  "finishPosition": 10,
-                  "last3F": "30秒70"
-                }
-              ],
-              "firstCount": 0,
-              "secondCount": 0,
-              "thirdCount": 0
-            },
-            {
               "frameNumber": 3,
               "horseNumber": 3,
-              "horseId": "H000651",
-              "horseName": "カームユキカゼΨ【号】",
-              "ownerName": "Sigure_Mia",
-              "jockeyName": "Sigure_Mia",
-              "previousRuns": [
-                {
-                  "eventId": "20261209",
-                  "raceId": "R04",
-                  "raceName": "未勝利戦《芝》",
-                  "grade": "未勝利",
-                  "finishPosition": 16,
-                  "last3F": ""
-                },
-                {
-                  "eventId": "20261129_1",
-                  "raceId": "R02",
-                  "raceName": "〇11月29日未勝利戦(別定A)《ダート》",
-                  "grade": "未勝利",
-                  "finishPosition": 4,
-                  "last3F": "32秒67"
-                }
-              ],
-              "firstCount": 0,
-              "secondCount": 0,
-              "thirdCount": 0
-            },
-            {
-              "frameNumber": 4,
-              "horseNumber": 4,
               "horseId": "H000682",
               "horseName": "アルファロミオ【号】",
               "ownerName": "キョンシー",
@@ -389,8 +348,8 @@
               "thirdCount": 0
             },
             {
-              "frameNumber": 5,
-              "horseNumber": 5,
+              "frameNumber": 4,
+              "horseNumber": 4,
               "horseId": "H000753",
               "horseName": "ドデカモンテ【号】",
               "ownerName": "おとおと",
@@ -418,45 +377,45 @@
               "thirdCount": 0
             },
             {
-              "frameNumber": 6,
-              "horseNumber": 6,
-              "horseId": "H000569",
-              "horseName": "レーゲンタイガー§【号】",
-              "ownerName": "雨乃ユウ",
-              "jockeyName": "Sirius.S",
+              "frameNumber": 5,
+              "horseNumber": 5,
+              "horseId": "H000585",
+              "horseName": "ScoopRuler★★★【号】",
+              "ownerName": "なぎっちゅ。",
+              "jockeyName": "雨乃ユウ",
               "previousRuns": [
                 {
                   "eventId": "20261209",
                   "raceId": "R02",
                   "raceName": "OP 大雪ハンデキャップ《芝》",
                   "grade": "OP(別定B)",
-                  "finishPosition": 6,
-                  "last3F": "32秒38"
+                  "finishPosition": 12,
+                  "last3F": "30秒89"
                 },
                 {
-                  "eventId": "20261206",
+                  "eventId": "20261122",
+                  "raceId": "R02",
+                  "raceName": "〇11月22日未勝利戦(別定A)《芝》",
+                  "grade": "未勝利",
+                  "finishPosition": 4,
+                  "last3F": "32秒75"
+                },
+                {
+                  "eventId": "20261107_1",
                   "raceId": "R01",
-                  "raceName": "未勝利戦《芝》",
+                  "raceName": "〇11月7日未勝利戦(別定A) ケンターキー1600",
                   "grade": "未勝利",
-                  "finishPosition": 13,
-                  "last3F": "32秒04"
-                },
-                {
-                  "eventId": "20261205",
-                  "raceId": "R04",
-                  "raceName": "未勝利戦《芝》",
-                  "grade": "未勝利",
-                  "finishPosition": 11,
-                  "last3F": "31秒66"
+                  "finishPosition": 10,
+                  "last3F": "30秒70"
                 }
               ],
               "firstCount": 0,
               "secondCount": 0,
-              "thirdCount": 1
+              "thirdCount": 0
             },
             {
-              "frameNumber": 7,
-              "horseNumber": 7,
+              "frameNumber": 6,
+              "horseNumber": 6,
               "horseId": "H000727",
               "horseName": "ゲッカライメイΨ【号】",
               "ownerName": "メデタイラー",
@@ -490,6 +449,47 @@
               "firstCount": 0,
               "secondCount": 0,
               "thirdCount": 0
+            },
+            {
+              "frameNumber": 7,
+              "horseNumber": 7,
+              "horseId": "H000763",
+              "horseName": "アルファー努【号】",
+              "ownerName": "MiYaBi_o_o",
+              "jockeyName": "MiYaBi_o_o",
+              "previousRuns": [],
+              "firstCount": 0,
+              "secondCount": 0,
+              "thirdCount": 0
+            },
+            {
+              "frameNumber": 8,
+              "horseNumber": 8,
+              "horseId": "H000651",
+              "horseName": "カームユキカゼΨ【号】",
+              "ownerName": "Sigure_Mia",
+              "jockeyName": "Sigure_Mia",
+              "previousRuns": [
+                {
+                  "eventId": "20261209",
+                  "raceId": "R04",
+                  "raceName": "未勝利戦《芝》",
+                  "grade": "未勝利",
+                  "finishPosition": 16,
+                  "last3F": ""
+                },
+                {
+                  "eventId": "20261129_1",
+                  "raceId": "R02",
+                  "raceName": "〇11月29日未勝利戦(別定A)《ダート》",
+                  "grade": "未勝利",
+                  "finishPosition": 4,
+                  "last3F": "32秒67"
+                }
+              ],
+              "firstCount": 0,
+              "secondCount": 0,
+              "thirdCount": 0
             }
           ]
         },
@@ -508,6 +508,117 @@
             {
               "frameNumber": 1,
               "horseNumber": 1,
+              "horseId": "H000674",
+              "horseName": "レーゲンアインス【号】",
+              "ownerName": "雨乃ユウ",
+              "jockeyName": "雨乃ユウ",
+              "previousRuns": [
+                {
+                  "eventId": "20261209",
+                  "raceId": "R03",
+                  "raceName": "G3 カトレアカップ《ダート》",
+                  "grade": "G3(別定B)",
+                  "finishPosition": 5,
+                  "last3F": "31秒56"
+                },
+                {
+                  "eventId": "20261206",
+                  "raceId": "R02",
+                  "raceName": "OP 初氷ステークス《ダート》",
+                  "grade": "OP(別定B)",
+                  "finishPosition": 2,
+                  "last3F": "31秒62"
+                },
+                {
+                  "eventId": "20261205",
+                  "raceId": "R01",
+                  "raceName": "未勝利戦《ダート》",
+                  "grade": "未勝利",
+                  "finishPosition": 1,
+                  "last3F": "31秒33"
+                }
+              ],
+              "firstCount": 1,
+              "secondCount": 1,
+              "thirdCount": 1
+            },
+            {
+              "frameNumber": 1,
+              "horseNumber": 2,
+              "horseId": "H000654",
+              "horseName": "ベビーツー暴【号】",
+              "ownerName": "RenNeko12",
+              "jockeyName": "MiYaBi_o_o",
+              "previousRuns": [
+                {
+                  "eventId": "20261209",
+                  "raceId": "R03",
+                  "raceName": "G3 カトレアカップ《ダート》",
+                  "grade": "G3(別定B)",
+                  "finishPosition": 7,
+                  "last3F": "31秒24"
+                },
+                {
+                  "eventId": "20261205",
+                  "raceId": "R01",
+                  "raceName": "未勝利戦《ダート》",
+                  "grade": "未勝利",
+                  "finishPosition": 3,
+                  "last3F": "31秒00"
+                },
+                {
+                  "eventId": "20261202",
+                  "raceId": "R02",
+                  "raceName": "OP おいでよ豪雪地帯特別《ダート》",
+                  "grade": "OP(別定B)",
+                  "finishPosition": 3,
+                  "last3F": ""
+                }
+              ],
+              "firstCount": 0,
+              "secondCount": 0,
+              "thirdCount": 3
+            },
+            {
+              "frameNumber": 2,
+              "horseNumber": 3,
+              "horseId": "H000555",
+              "horseName": "パルティータ♪【号】",
+              "ownerName": "inブリ",
+              "jockeyName": "小雨xiaoyu",
+              "previousRuns": [
+                {
+                  "eventId": "20261121",
+                  "raceId": "R02",
+                  "raceName": "〇11月21日未勝利戦(別定A)《ダート》",
+                  "grade": "未勝利",
+                  "finishPosition": 1,
+                  "last3F": "31秒03"
+                },
+                {
+                  "eventId": "20261118",
+                  "raceId": "R01",
+                  "raceName": "〇11月18日未勝利戦(別定A)《ダート》",
+                  "grade": "未勝利",
+                  "finishPosition": 5,
+                  "last3F": "32秒24"
+                },
+                {
+                  "eventId": "20261108",
+                  "raceId": "R01",
+                  "raceName": "〇G2(別定C) ダイヤモンドリリーステークストンキョー2000",
+                  "grade": "G2(別定C)",
+                  "finishPosition": 11,
+                  "last3F": ""
+                }
+              ],
+              "firstCount": 1,
+              "secondCount": 1,
+              "thirdCount": 0
+            },
+            {
+              "frameNumber": 2,
+              "horseNumber": 4,
               "horseId": "H000690",
               "horseName": "TeddyArthur【号】",
               "ownerName": "Teddy_Aoumi",
@@ -535,103 +646,45 @@
               "thirdCount": 0
             },
             {
-              "frameNumber": 1,
-              "horseNumber": 2,
-              "horseId": "H000713",
-              "horseName": "セーヴアステリオン羅【号】",
-              "ownerName": "Annulaire",
-              "jockeyName": "Annulaire",
+              "frameNumber": 3,
+              "horseNumber": 5,
+              "horseId": "H000716",
+              "horseName": "ルチカシャーロック★★★★【号】",
+              "ownerName": "YuyaKuga",
+              "jockeyName": "YuyaKuga",
               "previousRuns": [
                 {
                   "eventId": "20261209",
                   "raceId": "R01",
                   "raceName": "未勝利戦《ダート》",
                   "grade": "未勝利",
-                  "finishPosition": 9,
-                  "last3F": "33秒29"
-                },
-                {
-                  "eventId": "20261205",
-                  "raceId": "R01",
-                  "raceName": "未勝利戦《ダート》",
-                  "grade": "未勝利",
-                  "finishPosition": 6,
-                  "last3F": "32秒86"
-                },
-                {
-                  "eventId": "20261202",
-                  "raceId": "R02",
-                  "raceName": "OP おいでよ豪雪地帯特別《ダート》",
-                  "grade": "OP(別定B)",
-                  "finishPosition": 6,
-                  "last3F": "33秒08"
-                }
-              ],
-              "firstCount": 0,
-              "secondCount": 1,
-              "thirdCount": 0
-            },
-            {
-              "frameNumber": 2,
-              "horseNumber": 3,
-              "horseId": "H000761",
-              "horseName": "フェーン【号】",
-              "ownerName": "OoまるoO",
-              "jockeyName": "OoまるoO",
-              "previousRuns": [
-                {
-                  "eventId": "20261209",
-                  "raceId": "R01",
-                  "raceName": "未勝利戦《ダート》",
-                  "grade": "未勝利",
-                  "finishPosition": 1,
-                  "last3F": "30秒64"
-                }
-              ],
-              "firstCount": 1,
-              "secondCount": 0,
-              "thirdCount": 0
-            },
-            {
-              "frameNumber": 2,
-              "horseNumber": 4,
-              "horseId": "H000699",
-              "horseName": "グレボリーキャット暴【号】",
-              "ownerName": "ぎんねこ851",
-              "jockeyName": "東雲れいあ",
-              "previousRuns": [
-                {
-                  "eventId": "20261209",
-                  "raceId": "R03",
-                  "raceName": "G3 カトレアカップ《ダート》",
-                  "grade": "G3(別定B)",
-                  "finishPosition": 1,
-                  "last3F": "31秒97"
+                  "finishPosition": 3,
+                  "last3F": "30秒83"
                 },
                 {
                   "eventId": "20261206",
                   "raceId": "R04",
                   "raceName": "未勝利戦《ダート》",
                   "grade": "未勝利",
-                  "finishPosition": 1,
-                  "last3F": "31秒71"
+                  "finishPosition": 4,
+                  "last3F": "31秒29"
                 },
                 {
-                  "eventId": "20261125",
+                  "eventId": "20261202",
                   "raceId": "R02",
-                  "raceName": "〇11月25日新馬戦(斤量なし)《ダート》",
-                  "grade": "新馬",
-                  "finishPosition": 6,
-                  "last3F": "31秒56"
+                  "raceName": "OP おいでよ豪雪地帯特別《ダート》",
+                  "grade": "OP(別定B)",
+                  "finishPosition": 7,
+                  "last3F": "31秒20"
                 }
               ],
-              "firstCount": 2,
+              "firstCount": 0,
               "secondCount": 0,
-              "thirdCount": 0
+              "thirdCount": 1
             },
             {
               "frameNumber": 3,
-              "horseNumber": 5,
+              "horseNumber": 6,
               "horseId": "H000764",
               "horseName": "ドデカホーネット【号】",
               "ownerName": "おとおと",
@@ -640,43 +693,6 @@
               "firstCount": 0,
               "secondCount": 0,
               "thirdCount": 0
-            },
-            {
-              "frameNumber": 3,
-              "horseNumber": 6,
-              "horseId": "H000608",
-              "horseName": "ツキノハリケーンα【号】",
-              "ownerName": "結月アオバ",
-              "jockeyName": "結月アオバ",
-              "previousRuns": [
-                {
-                  "eventId": "20261205",
-                  "raceId": "R01",
-                  "raceName": "未勝利戦《ダート》",
-                  "grade": "未勝利",
-                  "finishPosition": 2,
-                  "last3F": "31秒85"
-                },
-                {
-                  "eventId": "20261202",
-                  "raceId": "R02",
-                  "raceName": "OP おいでよ豪雪地帯特別《ダート》",
-                  "grade": "OP(別定B)",
-                  "finishPosition": 11,
-                  "last3F": "31秒26"
-                },
-                {
-                  "eventId": "20261122",
-                  "raceId": "R03",
-                  "raceName": "〇11月22日OP戦(別定A) 初雪ステークス《ダート》",
-                  "grade": "OP(別定A)",
-                  "finishPosition": 2,
-                  "last3F": "31秒06"
-                }
-              ],
-              "firstCount": 0,
-              "secondCount": 3,
-              "thirdCount": 1
             },
             {
               "frameNumber": 4,
@@ -718,6 +734,113 @@
             {
               "frameNumber": 4,
               "horseNumber": 8,
+              "horseId": "H000713",
+              "horseName": "セーヴアステリオン羅【号】",
+              "ownerName": "Annulaire",
+              "jockeyName": "Annulaire",
+              "previousRuns": [
+                {
+                  "eventId": "20261209",
+                  "raceId": "R01",
+                  "raceName": "未勝利戦《ダート》",
+                  "grade": "未勝利",
+                  "finishPosition": 9,
+                  "last3F": "33秒29"
+                },
+                {
+                  "eventId": "20261205",
+                  "raceId": "R01",
+                  "raceName": "未勝利戦《ダート》",
+                  "grade": "未勝利",
+                  "finishPosition": 6,
+                  "last3F": "32秒86"
+                },
+                {
+                  "eventId": "20261202",
+                  "raceId": "R02",
+                  "raceName": "OP おいでよ豪雪地帯特別《ダート》",
+                  "grade": "OP(別定B)",
+                  "finishPosition": 6,
+                  "last3F": "33秒08"
+                }
+              ],
+              "firstCount": 0,
+              "secondCount": 1,
+              "thirdCount": 0
+            },
+            {
+              "frameNumber": 5,
+              "horseNumber": 9,
+              "horseId": "H000760",
+              "horseName": "アンリーアル【号】",
+              "ownerName": "Sirius.S",
+              "jockeyName": "Sirius.S",
+              "previousRuns": [],
+              "firstCount": 0,
+              "secondCount": 0,
+              "thirdCount": 0
+            },
+            {
+              "frameNumber": 5,
+              "horseNumber": 10,
+              "horseId": "H000699",
+              "horseName": "グレボリーキャット暴【号】",
+              "ownerName": "ぎんねこ851",
+              "jockeyName": "東雲れいあ",
+              "previousRuns": [
+                {
+                  "eventId": "20261209",
+                  "raceId": "R03",
+                  "raceName": "G3 カトレアカップ《ダート》",
+                  "grade": "G3(別定B)",
+                  "finishPosition": 1,
+                  "last3F": "31秒97"
+                },
+                {
+                  "eventId": "20261206",
+                  "raceId": "R04",
+                  "raceName": "未勝利戦《ダート》",
+                  "grade": "未勝利",
+                  "finishPosition": 1,
+                  "last3F": "31秒71"
+                },
+                {
+                  "eventId": "20261125",
+                  "raceId": "R02",
+                  "raceName": "〇11月25日新馬戦(斤量なし)《ダート》",
+                  "grade": "新馬",
+                  "finishPosition": 6,
+                  "last3F": "31秒56"
+                }
+              ],
+              "firstCount": 2,
+              "secondCount": 0,
+              "thirdCount": 0
+            },
+            {
+              "frameNumber": 6,
+              "horseNumber": 11,
+              "horseId": "H000747",
+              "horseName": "メデタイマツリダ★★★★【号】",
+              "ownerName": "メデタイラー",
+              "jockeyName": "メデタイラー",
+              "previousRuns": [
+                {
+                  "eventId": "20261209",
+                  "raceId": "R02",
+                  "raceName": "OP 大雪ハンデキャップ《芝》",
+                  "grade": "OP(別定B)",
+                  "finishPosition": 16,
+                  "last3F": "31秒01"
+                }
+              ],
+              "firstCount": 0,
+              "secondCount": 0,
+              "thirdCount": 0
+            },
+            {
+              "frameNumber": 6,
+              "horseNumber": 12,
               "horseId": "H000701",
               "horseName": "スパークルブレード豊【号】",
               "ownerName": "Nele-san",
@@ -753,185 +876,62 @@
               "thirdCount": 0
             },
             {
-              "frameNumber": 5,
-              "horseNumber": 9,
-              "horseId": "H000555",
-              "horseName": "パルティータ♪【号】",
-              "ownerName": "inブリ",
-              "jockeyName": "小雨xiaoyu",
-              "previousRuns": [
-                {
-                  "eventId": "20261121",
-                  "raceId": "R02",
-                  "raceName": "〇11月21日未勝利戦(別定A)《ダート》",
-                  "grade": "未勝利",
-                  "finishPosition": 1,
-                  "last3F": "31秒03"
-                },
-                {
-                  "eventId": "20261118",
-                  "raceId": "R01",
-                  "raceName": "〇11月18日未勝利戦(別定A)《ダート》",
-                  "grade": "未勝利",
-                  "finishPosition": 5,
-                  "last3F": "32秒24"
-                },
-                {
-                  "eventId": "20261108",
-                  "raceId": "R01",
-                  "raceName": "〇G2(別定C) ダイヤモンドリリーステークストンキョー2000",
-                  "grade": "G2(別定C)",
-                  "finishPosition": 11,
-                  "last3F": ""
-                }
-              ],
-              "firstCount": 1,
-              "secondCount": 1,
-              "thirdCount": 0
-            },
-            {
-              "frameNumber": 5,
-              "horseNumber": 10,
-              "horseId": "H000654",
-              "horseName": "ベビーツー暴【号】",
-              "ownerName": "RenNeko12",
-              "jockeyName": "MiYaBi_o_o",
-              "previousRuns": [
-                {
-                  "eventId": "20261209",
-                  "raceId": "R03",
-                  "raceName": "G3 カトレアカップ《ダート》",
-                  "grade": "G3(別定B)",
-                  "finishPosition": 7,
-                  "last3F": "31秒24"
-                },
-                {
-                  "eventId": "20261205",
-                  "raceId": "R01",
-                  "raceName": "未勝利戦《ダート》",
-                  "grade": "未勝利",
-                  "finishPosition": 3,
-                  "last3F": "31秒00"
-                },
-                {
-                  "eventId": "20261202",
-                  "raceId": "R02",
-                  "raceName": "OP おいでよ豪雪地帯特別《ダート》",
-                  "grade": "OP(別定B)",
-                  "finishPosition": 3,
-                  "last3F": ""
-                }
-              ],
-              "firstCount": 0,
-              "secondCount": 0,
-              "thirdCount": 3
-            },
-            {
-              "frameNumber": 6,
-              "horseNumber": 11,
-              "horseId": "H000760",
-              "horseName": "アンリーアル【号】",
-              "ownerName": "Sirius.S",
-              "jockeyName": "Sirius.S",
-              "previousRuns": [],
-              "firstCount": 0,
-              "secondCount": 0,
-              "thirdCount": 0
-            },
-            {
-              "frameNumber": 6,
-              "horseNumber": 12,
-              "horseId": "H000716",
-              "horseName": "ルチカシャーロック★★★★【号】",
-              "ownerName": "YuyaKuga",
-              "jockeyName": "YuyaKuga",
-              "previousRuns": [
-                {
-                  "eventId": "20261209",
-                  "raceId": "R01",
-                  "raceName": "未勝利戦《ダート》",
-                  "grade": "未勝利",
-                  "finishPosition": 3,
-                  "last3F": "30秒83"
-                },
-                {
-                  "eventId": "20261206",
-                  "raceId": "R04",
-                  "raceName": "未勝利戦《ダート》",
-                  "grade": "未勝利",
-                  "finishPosition": 4,
-                  "last3F": "31秒29"
-                },
-                {
-                  "eventId": "20261202",
-                  "raceId": "R02",
-                  "raceName": "OP おいでよ豪雪地帯特別《ダート》",
-                  "grade": "OP(別定B)",
-                  "finishPosition": 7,
-                  "last3F": "31秒20"
-                }
-              ],
-              "firstCount": 0,
-              "secondCount": 0,
-              "thirdCount": 1
-            },
-            {
               "frameNumber": 7,
               "horseNumber": 13,
-              "horseId": "H000674",
-              "horseName": "レーゲンアインス【号】",
-              "ownerName": "雨乃ユウ",
-              "jockeyName": "雨乃ユウ",
+              "horseId": "H000761",
+              "horseName": "フェーン【号】",
+              "ownerName": "OoまるoO",
+              "jockeyName": "OoまるoO",
               "previousRuns": [
                 {
                   "eventId": "20261209",
-                  "raceId": "R03",
-                  "raceName": "G3 カトレアカップ《ダート》",
-                  "grade": "G3(別定B)",
-                  "finishPosition": 5,
-                  "last3F": "31秒56"
-                },
-                {
-                  "eventId": "20261206",
-                  "raceId": "R02",
-                  "raceName": "OP 初氷ステークス《ダート》",
-                  "grade": "OP(別定B)",
-                  "finishPosition": 2,
-                  "last3F": "31秒62"
-                },
-                {
-                  "eventId": "20261205",
                   "raceId": "R01",
                   "raceName": "未勝利戦《ダート》",
                   "grade": "未勝利",
                   "finishPosition": 1,
-                  "last3F": "31秒33"
+                  "last3F": "30秒64"
                 }
               ],
               "firstCount": 1,
-              "secondCount": 1,
-              "thirdCount": 1
+              "secondCount": 0,
+              "thirdCount": 0
             },
             {
               "frameNumber": 7,
               "horseNumber": 14,
-              "horseId": "H000747",
-              "horseName": "メデタイマツリダ★★★★【号】",
-              "ownerName": "メデタイラー",
-              "jockeyName": "メデタイラー",
+              "horseId": "H000608",
+              "horseName": "ツキノハリケーンα【号】",
+              "ownerName": "結月アオバ",
+              "jockeyName": "結月アオバ",
               "previousRuns": [
                 {
-                  "eventId": "20261209",
+                  "eventId": "20261205",
+                  "raceId": "R01",
+                  "raceName": "未勝利戦《ダート》",
+                  "grade": "未勝利",
+                  "finishPosition": 2,
+                  "last3F": "31秒85"
+                },
+                {
+                  "eventId": "20261202",
                   "raceId": "R02",
-                  "raceName": "OP 大雪ハンデキャップ《芝》",
+                  "raceName": "OP おいでよ豪雪地帯特別《ダート》",
                   "grade": "OP(別定B)",
-                  "finishPosition": 16,
-                  "last3F": "31秒01"
+                  "finishPosition": 11,
+                  "last3F": "31秒26"
+                },
+                {
+                  "eventId": "20261122",
+                  "raceId": "R03",
+                  "raceName": "〇11月22日OP戦(別定A) 初雪ステークス《ダート》",
+                  "grade": "OP(別定A)",
+                  "finishPosition": 2,
+                  "last3F": "31秒06"
                 }
               ],
               "firstCount": 0,
-              "secondCount": 0,
-              "thirdCount": 0
+              "secondCount": 3,
+              "thirdCount": 1
             },
             {
               "frameNumber": 7,
@@ -987,6 +987,72 @@
             {
               "frameNumber": 1,
               "horseNumber": 1,
+              "horseId": "H000537",
+              "horseName": "ムーンアステラリア★★★★【号】",
+              "ownerName": "桜月ミヅキ",
+              "jockeyName": "Nele-san",
+              "previousRuns": [
+                {
+                  "eventId": "20261206",
+                  "raceId": "R03",
+                  "raceName": "G3 冬夜賞《芝》",
+                  "grade": "G3(別定B)",
+                  "finishPosition": 8,
+                  "last3F": "31秒18"
+                },
+                {
+                  "eventId": "20261128",
+                  "raceId": "R04",
+                  "raceName": "〇11月28日G3(別定B)ブラックフライデーステークス《芝》",
+                  "grade": "G3(別定B)",
+                  "finishPosition": 5,
+                  "last3F": "31秒06"
+                },
+                {
+                  "eventId": "20261121",
+                  "raceId": "R03",
+                  "raceName": "〇11月21日500万戦(別定A)《芝》",
+                  "grade": "特別(500万下)",
+                  "finishPosition": 1,
+                  "last3F": "31秒41"
+                }
+              ],
+              "firstCount": 1,
+              "secondCount": 0,
+              "thirdCount": 1
+            },
+            {
+              "frameNumber": 1,
+              "horseNumber": 2,
+              "horseId": "H000746",
+              "horseName": "ルチカガングニール努【号】",
+              "ownerName": "YuyaKuga",
+              "jockeyName": "YuyaKuga",
+              "previousRuns": [
+                {
+                  "eventId": "20261209",
+                  "raceId": "R02",
+                  "raceName": "OP 大雪ハンデキャップ《芝》",
+                  "grade": "OP(別定B)",
+                  "finishPosition": 2,
+                  "last3F": "29秒79"
+                },
+                {
+                  "eventId": "20261205",
+                  "raceId": "R03",
+                  "raceName": "G2 極月賞《ダート》",
+                  "grade": "G2(別定C)",
+                  "finishPosition": 4,
+                  "last3F": "30秒82"
+                }
+              ],
+              "firstCount": 0,
+              "secondCount": 1,
+              "thirdCount": 0
+            },
+            {
+              "frameNumber": 2,
+              "horseNumber": 3,
               "horseId": "H000684",
               "horseName": "ツキノストリート★★★【号】",
               "ownerName": "結月アオバ",
@@ -1014,29 +1080,8 @@
               "thirdCount": 0
             },
             {
-              "frameNumber": 1,
-              "horseNumber": 2,
-              "horseId": "H000681",
-              "horseName": "チンタマーニλ【号】",
-              "ownerName": "らいむぎぱん",
-              "jockeyName": "小雨xiaoyu",
-              "previousRuns": [
-                {
-                  "eventId": "20261125",
-                  "raceId": "R04",
-                  "raceName": "〇11月25日OP(別定B)アルカディア賞《ダート》",
-                  "grade": "OP(別定B)",
-                  "finishPosition": 1,
-                  "last3F": "32秒26"
-                }
-              ],
-              "firstCount": 1,
-              "secondCount": 0,
-              "thirdCount": 0
-            },
-            {
               "frameNumber": 2,
-              "horseNumber": 3,
+              "horseNumber": 4,
               "horseId": "H000409",
               "horseName": "オイシイマンゴー¶【号】",
               "ownerName": "toburuku",
@@ -1072,140 +1117,57 @@
               "thirdCount": 0
             },
             {
-              "frameNumber": 2,
-              "horseNumber": 4,
-              "horseId": "H000746",
-              "horseName": "ルチカガングニール努【号】",
-              "ownerName": "YuyaKuga",
-              "jockeyName": "YuyaKuga",
-              "previousRuns": [
-                {
-                  "eventId": "20261209",
-                  "raceId": "R02",
-                  "raceName": "OP 大雪ハンデキャップ《芝》",
-                  "grade": "OP(別定B)",
-                  "finishPosition": 2,
-                  "last3F": "29秒79"
-                },
-                {
-                  "eventId": "20261205",
-                  "raceId": "R03",
-                  "raceName": "G2 極月賞《ダート》",
-                  "grade": "G2(別定C)",
-                  "finishPosition": 4,
-                  "last3F": "30秒82"
-                }
-              ],
-              "firstCount": 0,
-              "secondCount": 1,
-              "thirdCount": 0
-            },
-            {
               "frameNumber": 3,
               "horseNumber": 5,
-              "horseId": "H000660",
-              "horseName": "アリアΘ【号】",
-              "ownerName": "とりとりのすけたろ",
-              "jockeyName": "Sirius.S",
-              "previousRuns": [
-                {
-                  "eventId": "20261209",
-                  "raceId": "R04",
-                  "raceName": "未勝利戦《芝》",
-                  "grade": "未勝利",
-                  "finishPosition": 1,
-                  "last3F": "30秒65"
-                },
-                {
-                  "eventId": "20261125",
-                  "raceId": "R03-B",
-                  "raceName": "〇11月25日新馬戦(斤量なし)《芝》 B組",
-                  "grade": "新馬",
-                  "finishPosition": 4,
-                  "last3F": "31秒63"
-                }
-              ],
-              "firstCount": 1,
+              "horseId": "H000765",
+              "horseName": "プリンセスムーン♪【号】",
+              "ownerName": "メデタイラー",
+              "jockeyName": "メデタイラー",
+              "previousRuns": [],
+              "firstCount": 0,
               "secondCount": 0,
               "thirdCount": 0
             },
             {
               "frameNumber": 3,
               "horseNumber": 6,
-              "horseId": "H000421",
-              "horseName": "マイジャグラーβ【号】",
-              "ownerName": "東雲れいあ",
-              "jockeyName": "東雲れいあ",
+              "horseId": "H000530",
+              "horseName": "リーフ努【号】",
+              "ownerName": "キョンシー",
+              "jockeyName": "キョンシー",
               "previousRuns": [
                 {
-                  "eventId": "20261206",
-                  "raceId": "R02",
-                  "raceName": "OP 初氷ステークス《ダート》",
-                  "grade": "OP(別定B)",
-                  "finishPosition": 4,
-                  "last3F": "32秒31"
+                  "eventId": "20261205",
+                  "raceId": "R03",
+                  "raceName": "G2 極月賞《ダート》",
+                  "grade": "G2(別定C)",
+                  "finishPosition": 3,
+                  "last3F": "31秒08"
                 },
                 {
                   "eventId": "20261118",
-                  "raceId": "R03",
-                  "raceName": "〇11月18日500万以下戦(別定A)《ダート》",
-                  "grade": "特別(500万下)",
-                  "finishPosition": 1,
-                  "last3F": "31秒51"
-                },
-                {
-                  "eventId": "20261111_1",
-                  "raceId": "R01",
-                  "raceName": "〇11月11日未勝利戦(別定A)ケンターキー1600",
-                  "grade": "未勝利",
-                  "finishPosition": 7,
-                  "last3F": "29秒88"
-                }
-              ],
-              "firstCount": 1,
-              "secondCount": 0,
-              "thirdCount": 1
-            },
-            {
-              "frameNumber": 4,
-              "horseNumber": 7,
-              "horseId": "H000533",
-              "horseName": "アグニトマホークΣ【号】",
-              "ownerName": "Sigure_Mia",
-              "jockeyName": "Haru_0110",
-              "previousRuns": [
-                {
-                  "eventId": "20261125",
-                  "raceId": "R01",
-                  "raceName": "〇11月25日未勝利戦(別定A)《芝》",
-                  "grade": "未勝利",
-                  "finishPosition": 10,
-                  "last3F": "32秒56"
-                },
-                {
-                  "eventId": "20261122",
-                  "raceId": "R02",
-                  "raceName": "〇11月22日未勝利戦(別定A)《芝》",
-                  "grade": "未勝利",
+                  "raceId": "R04",
+                  "raceName": "〇11月18日G3(別定C) 桜坂競馬場開場記念《芝》",
+                  "grade": "G3(別定C)",
                   "finishPosition": 3,
-                  "last3F": "32秒48"
+                  "last3F": "30秒80"
                 },
                 {
-                  "eventId": "20261108_1",
-                  "raceId": "R01-A",
-                  "raceName": "〇11月8日未勝利戦(別定A)トンキョー2000 A組",
-                  "grade": "未勝利",
-                  "finishPosition": 4,
-                  "last3F": "31秒09"
+                  "eventId": "20261108",
+                  "raceId": "R01",
+                  "raceName": "〇G2(別定C) ダイヤモンドリリーステークストンキョー2000",
+                  "grade": "G2(別定C)",
+                  "finishPosition": 3,
+                  "last3F": ""
                 }
               ],
               "firstCount": 0,
               "secondCount": 0,
-              "thirdCount": 1
+              "thirdCount": 5
             },
             {
               "frameNumber": 4,
-              "horseNumber": 8,
+              "horseNumber": 7,
               "horseId": "H000578",
               "horseName": "テディーラグドール★★★【号】",
               "ownerName": "Teddy_Aoumi",
@@ -1239,6 +1201,43 @@
               "firstCount": 1,
               "secondCount": 0,
               "thirdCount": 0
+            },
+            {
+              "frameNumber": 4,
+              "horseNumber": 8,
+              "horseId": "H000543",
+              "horseName": "カオスノヴァ【号】",
+              "ownerName": "RenNeko12",
+              "jockeyName": "RenNeko12",
+              "previousRuns": [
+                {
+                  "eventId": "20261129_1",
+                  "raceId": "R03",
+                  "raceName": "〇11月29日G3(別定C)オイシイマンゴーメモリアル《芝》",
+                  "grade": "G3(別定C)",
+                  "finishPosition": 2,
+                  "last3F": "30秒35"
+                },
+                {
+                  "eventId": "20261118",
+                  "raceId": "R03",
+                  "raceName": "〇11月18日500万以下戦(別定A)《ダート》",
+                  "grade": "特別(500万下)",
+                  "finishPosition": 3,
+                  "last3F": "31秒45"
+                },
+                {
+                  "eventId": "20261115_1",
+                  "raceId": "R01",
+                  "raceName": "〇11月15日未勝利戦(別定A)ケンターキー2000",
+                  "grade": "未勝利",
+                  "finishPosition": 4,
+                  "last3F": "32秒91"
+                }
+              ],
+              "firstCount": 0,
+              "secondCount": 2,
+              "thirdCount": 1
             },
             {
               "frameNumber": 5,
@@ -1280,80 +1279,93 @@
             {
               "frameNumber": 5,
               "horseNumber": 10,
-              "horseId": "H000675",
-              "horseName": "レーゲンシュバルツ【号】",
-              "ownerName": "雨乃ユウ",
-              "jockeyName": "inブリ",
+              "horseId": "H000681",
+              "horseName": "チンタマーニλ【号】",
+              "ownerName": "らいむぎぱん",
+              "jockeyName": "小雨xiaoyu",
               "previousRuns": [
                 {
-                  "eventId": "20261205",
-                  "raceId": "R02",
-                  "raceName": "OP 木枯らし特別《芝》",
+                  "eventId": "20261125",
+                  "raceId": "R04",
+                  "raceName": "〇11月25日OP(別定B)アルカディア賞《ダート》",
                   "grade": "OP(別定B)",
+                  "finishPosition": 1,
+                  "last3F": "32秒26"
+                }
+              ],
+              "firstCount": 1,
+              "secondCount": 0,
+              "thirdCount": 0
+            },
+            {
+              "frameNumber": 6,
+              "horseNumber": 11,
+              "horseId": "H000660",
+              "horseName": "アリアΘ【号】",
+              "ownerName": "とりとりのすけたろ",
+              "jockeyName": "Sirius.S",
+              "previousRuns": [
+                {
+                  "eventId": "20261209",
+                  "raceId": "R04",
+                  "raceName": "未勝利戦《芝》",
+                  "grade": "未勝利",
+                  "finishPosition": 1,
+                  "last3F": "30秒65"
+                },
+                {
+                  "eventId": "20261125",
+                  "raceId": "R03-B",
+                  "raceName": "〇11月25日新馬戦(斤量なし)《芝》 B組",
+                  "grade": "新馬",
                   "finishPosition": 4,
-                  "last3F": "31秒22"
+                  "last3F": "31秒63"
+                }
+              ],
+              "firstCount": 1,
+              "secondCount": 0,
+              "thirdCount": 0
+            },
+            {
+              "frameNumber": 6,
+              "horseNumber": 12,
+              "horseId": "H000627",
+              "horseName": "ラピドスマッシュΣ【号】",
+              "ownerName": "MiYaBi_o_o",
+              "jockeyName": "MiYaBi_o_o",
+              "previousRuns": [
+                {
+                  "eventId": "20261209",
+                  "raceId": "R04",
+                  "raceName": "未勝利戦《芝》",
+                  "grade": "未勝利",
+                  "finishPosition": 10,
+                  "last3F": "31秒39"
+                },
+                {
+                  "eventId": "20261206",
+                  "raceId": "R01",
+                  "raceName": "未勝利戦《芝》",
+                  "grade": "未勝利",
+                  "finishPosition": 5,
+                  "last3F": "31秒53"
                 },
                 {
                   "eventId": "20261202",
                   "raceId": "R03",
                   "raceName": "OP ドラミちゃん御生誕記念《芝》",
                   "grade": "OP(別定B)",
-                  "finishPosition": 3,
-                  "last3F": "30秒68"
-                },
-                {
-                  "eventId": "20261129_1",
-                  "raceId": "R03",
-                  "raceName": "〇11月29日G3(別定C)オイシイマンゴーメモリアル《芝》",
-                  "grade": "G3(別定C)",
-                  "finishPosition": 9,
-                  "last3F": "30秒43"
-                }
-              ],
-              "firstCount": 1,
-              "secondCount": 0,
-              "thirdCount": 1
-            },
-            {
-              "frameNumber": 6,
-              "horseNumber": 11,
-              "horseId": "H000537",
-              "horseName": "ムーンアステラリア★★★★【号】",
-              "ownerName": "桜月ミヅキ",
-              "jockeyName": "Nele-san",
-              "previousRuns": [
-                {
-                  "eventId": "20261206",
-                  "raceId": "R03",
-                  "raceName": "G3 冬夜賞《芝》",
-                  "grade": "G3(別定B)",
                   "finishPosition": 8,
-                  "last3F": "31秒18"
-                },
-                {
-                  "eventId": "20261128",
-                  "raceId": "R04",
-                  "raceName": "〇11月28日G3(別定B)ブラックフライデーステークス《芝》",
-                  "grade": "G3(別定B)",
-                  "finishPosition": 5,
-                  "last3F": "31秒06"
-                },
-                {
-                  "eventId": "20261121",
-                  "raceId": "R03",
-                  "raceName": "〇11月21日500万戦(別定A)《芝》",
-                  "grade": "特別(500万下)",
-                  "finishPosition": 1,
-                  "last3F": "31秒41"
+                  "last3F": "31秒87"
                 }
               ],
-              "firstCount": 1,
+              "firstCount": 0,
               "secondCount": 0,
-              "thirdCount": 1
+              "thirdCount": 0
             },
             {
-              "frameNumber": 6,
-              "horseNumber": 12,
+              "frameNumber": 7,
+              "horseNumber": 13,
               "horseId": "H000748",
               "horseName": "オヒサマポカポカ§【号】",
               "ownerName": "OoまるoO",
@@ -1382,7 +1394,81 @@
             },
             {
               "frameNumber": 7,
-              "horseNumber": 13,
+              "horseNumber": 14,
+              "horseId": "H000421",
+              "horseName": "マイジャグラーβ【号】",
+              "ownerName": "東雲れいあ",
+              "jockeyName": "東雲れいあ",
+              "previousRuns": [
+                {
+                  "eventId": "20261206",
+                  "raceId": "R02",
+                  "raceName": "OP 初氷ステークス《ダート》",
+                  "grade": "OP(別定B)",
+                  "finishPosition": 4,
+                  "last3F": "32秒31"
+                },
+                {
+                  "eventId": "20261118",
+                  "raceId": "R03",
+                  "raceName": "〇11月18日500万以下戦(別定A)《ダート》",
+                  "grade": "特別(500万下)",
+                  "finishPosition": 1,
+                  "last3F": "31秒51"
+                },
+                {
+                  "eventId": "20261111_1",
+                  "raceId": "R01",
+                  "raceName": "〇11月11日未勝利戦(別定A)ケンターキー1600",
+                  "grade": "未勝利",
+                  "finishPosition": 7,
+                  "last3F": "29秒88"
+                }
+              ],
+              "firstCount": 1,
+              "secondCount": 0,
+              "thirdCount": 1
+            },
+            {
+              "frameNumber": 7,
+              "horseNumber": 15,
+              "horseId": "H000533",
+              "horseName": "アグニトマホークΣ【号】",
+              "ownerName": "Sigure_Mia",
+              "jockeyName": "Haru_0110",
+              "previousRuns": [
+                {
+                  "eventId": "20261125",
+                  "raceId": "R01",
+                  "raceName": "〇11月25日未勝利戦(別定A)《芝》",
+                  "grade": "未勝利",
+                  "finishPosition": 10,
+                  "last3F": "32秒56"
+                },
+                {
+                  "eventId": "20261122",
+                  "raceId": "R02",
+                  "raceName": "〇11月22日未勝利戦(別定A)《芝》",
+                  "grade": "未勝利",
+                  "finishPosition": 3,
+                  "last3F": "32秒48"
+                },
+                {
+                  "eventId": "20261108_1",
+                  "raceId": "R01-A",
+                  "raceName": "〇11月8日未勝利戦(別定A)トンキョー2000 A組",
+                  "grade": "未勝利",
+                  "finishPosition": 4,
+                  "last3F": "31秒09"
+                }
+              ],
+              "firstCount": 0,
+              "secondCount": 0,
+              "thirdCount": 1
+            },
+            {
+              "frameNumber": 8,
+              "horseNumber": 16,
               "horseId": "H000724",
               "horseName": "RampageOW【号】",
               "ownerName": "小雨xiaoyu",
@@ -1418,77 +1504,40 @@
               "thirdCount": 0
             },
             {
-              "frameNumber": 7,
-              "horseNumber": 14,
-              "horseId": "H000530",
-              "horseName": "リーフ努【号】",
-              "ownerName": "キョンシー",
-              "jockeyName": "キョンシー",
+              "frameNumber": 8,
+              "horseNumber": 17,
+              "horseId": "H000675",
+              "horseName": "レーゲンシュバルツ【号】",
+              "ownerName": "雨乃ユウ",
+              "jockeyName": "inブリ",
               "previousRuns": [
                 {
                   "eventId": "20261205",
+                  "raceId": "R02",
+                  "raceName": "OP 木枯らし特別《芝》",
+                  "grade": "OP(別定B)",
+                  "finishPosition": 4,
+                  "last3F": "31秒22"
+                },
+                {
+                  "eventId": "20261202",
                   "raceId": "R03",
-                  "raceName": "G2 極月賞《ダート》",
-                  "grade": "G2(別定C)",
+                  "raceName": "OP ドラミちゃん御生誕記念《芝》",
+                  "grade": "OP(別定B)",
                   "finishPosition": 3,
-                  "last3F": "31秒08"
+                  "last3F": "30秒68"
                 },
-                {
-                  "eventId": "20261118",
-                  "raceId": "R04",
-                  "raceName": "〇11月18日G3(別定C) 桜坂競馬場開場記念《芝》",
-                  "grade": "G3(別定C)",
-                  "finishPosition": 3,
-                  "last3F": "30秒80"
-                },
-                {
-                  "eventId": "20261108",
-                  "raceId": "R01",
-                  "raceName": "〇G2(別定C) ダイヤモンドリリーステークストンキョー2000",
-                  "grade": "G2(別定C)",
-                  "finishPosition": 3,
-                  "last3F": ""
-                }
-              ],
-              "firstCount": 0,
-              "secondCount": 0,
-              "thirdCount": 5
-            },
-            {
-              "frameNumber": 7,
-              "horseNumber": 15,
-              "horseId": "H000543",
-              "horseName": "カオスノヴァ【号】",
-              "ownerName": "RenNeko12",
-              "jockeyName": "RenNeko12",
-              "previousRuns": [
                 {
                   "eventId": "20261129_1",
                   "raceId": "R03",
                   "raceName": "〇11月29日G3(別定C)オイシイマンゴーメモリアル《芝》",
                   "grade": "G3(別定C)",
-                  "finishPosition": 2,
-                  "last3F": "30秒35"
-                },
-                {
-                  "eventId": "20261118",
-                  "raceId": "R03",
-                  "raceName": "〇11月18日500万以下戦(別定A)《ダート》",
-                  "grade": "特別(500万下)",
-                  "finishPosition": 3,
-                  "last3F": "31秒45"
-                },
-                {
-                  "eventId": "20261115_1",
-                  "raceId": "R01",
-                  "raceName": "〇11月15日未勝利戦(別定A)ケンターキー2000",
-                  "grade": "未勝利",
-                  "finishPosition": 4,
-                  "last3F": "32秒91"
+                  "finishPosition": 9,
+                  "last3F": "30秒43"
                 }
               ],
-              "firstCount": 0,
-              "secondCount": 2,
+              "firstCount": 1,
+              "secondCount": 0,
               "thirdCount": 1
             }
           ]
@@ -1529,34 +1578,26 @@
             {
               "frameNumber": 1,
               "horseNumber": 2,
-              "horseId": "H000640",
-              "horseName": "マキシマムフロー♪【号】",
-              "ownerName": "Nagare -ながれ-",
-              "jockeyName": "結月アオバ",
+              "horseId": "H000644",
+              "horseName": "カームヴェルデΨ【号】",
+              "ownerName": "なぎっちゅ。",
+              "jockeyName": "メデタイラー",
               "previousRuns": [
                 {
-                  "eventId": "20261209",
+                  "eventId": "20261205",
                   "raceId": "R01",
                   "raceName": "未勝利戦《ダート》",
                   "grade": "未勝利",
-                  "finishPosition": 6,
-                  "last3F": "31秒73"
+                  "finishPosition": 10,
+                  "last3F": "31秒32"
                 },
                 {
-                  "eventId": "20261205",
+                  "eventId": "20261128",
                   "raceId": "R03",
-                  "raceName": "G2 極月賞《ダート》",
-                  "grade": "G2(別定C)",
-                  "finishPosition": 9,
-                  "last3F": "31秒28"
-                },
-                {
-                  "eventId": "20261202",
-                  "raceId": "R04",
-                  "raceName": "未勝利戦《ダート》",
-                  "grade": "未勝利",
+                  "raceName": "〇11月28日新馬戦(斤量なし)《ダート》",
+                  "grade": "新馬",
                   "finishPosition": 3,
-                  "last3F": "32秒11"
+                  "last3F": "31秒76"
                 }
               ],
               "firstCount": 0,
@@ -1595,35 +1636,80 @@
             {
               "frameNumber": 2,
               "horseNumber": 4,
-              "horseId": "H000667",
-              "horseName": "カームジュベナイル♪【号】",
-              "ownerName": "無作為無為",
-              "jockeyName": "Sigure_Mia",
+              "horseId": "H000718",
+              "horseName": "ルチカホームズ豊【号】",
+              "ownerName": "YuyaKuga",
+              "jockeyName": "YuyaKuga",
+              "previousRuns": [
+                {
+                  "eventId": "20261209",
+                  "raceId": "R03",
+                  "raceName": "G3 カトレアカップ《ダート》",
+                  "grade": "G3(別定B)",
+                  "finishPosition": 11,
+                  "last3F": "31秒39"
+                },
+                {
+                  "eventId": "20261206",
+                  "raceId": "R02",
+                  "raceName": "OP 初氷ステークス《ダート》",
+                  "grade": "OP(別定B)",
+                  "finishPosition": 3,
+                  "last3F": ""
+                },
+                {
+                  "eventId": "20261129_1",
+                  "raceId": "R02",
+                  "raceName": "〇11月29日未勝利戦(別定A)《ダート》",
+                  "grade": "未勝利",
+                  "finishPosition": 9,
+                  "last3F": "31秒22"
+                }
+              ],
+              "firstCount": 0,
+              "secondCount": 0,
+              "thirdCount": 1
+            },
+            {
+              "frameNumber": 3,
+              "horseNumber": 5,
+              "horseId": "H000640",
+              "horseName": "マキシマムフロー♪【号】",
+              "ownerName": "Nagare -ながれ-",
+              "jockeyName": "結月アオバ",
               "previousRuns": [
                 {
                   "eventId": "20261209",
                   "raceId": "R01",
                   "raceName": "未勝利戦《ダート》",
                   "grade": "未勝利",
-                  "finishPosition": 4,
-                  "last3F": "32秒91"
+                  "finishPosition": 6,
+                  "last3F": "31秒73"
                 },
                 {
-                  "eventId": "20261129_1",
-                  "raceId": "R01",
-                  "raceName": "〇11月29日未勝利戦(別定A)《芝》",
+                  "eventId": "20261205",
+                  "raceId": "R03",
+                  "raceName": "G2 極月賞《ダート》",
+                  "grade": "G2(別定C)",
+                  "finishPosition": 9,
+                  "last3F": "31秒28"
+                },
+                {
+                  "eventId": "20261202",
+                  "raceId": "R04",
+                  "raceName": "未勝利戦《ダート》",
                   "grade": "未勝利",
-                  "finishPosition": 6,
-                  "last3F": "33秒15"
+                  "finishPosition": 3,
+                  "last3F": "32秒11"
                 }
               ],
               "firstCount": 0,
               "secondCount": 0,
-              "thirdCount": 0
+              "thirdCount": 1
             },
             {
               "frameNumber": 3,
-              "horseNumber": 5,
+              "horseNumber": 6,
               "horseId": "H000579",
               "horseName": "サバノアシタΣ【号】",
               "ownerName": "さば煮05",
@@ -1659,8 +1745,8 @@
               "thirdCount": 1
             },
             {
-              "frameNumber": 3,
-              "horseNumber": 6,
+              "frameNumber": 4,
+              "horseNumber": 7,
               "horseId": "H000600",
               "horseName": "レーゲンブロッサムΨ【号】",
               "ownerName": "Annulaire",
@@ -1697,7 +1783,86 @@
             },
             {
               "frameNumber": 4,
-              "horseNumber": 7,
+              "horseNumber": 8,
+              "horseId": "H000691",
+              "horseName": "インブリードコワイ【号】",
+              "ownerName": "Teddy_Aoumi",
+              "jockeyName": "さば煮05",
+              "previousRuns": [
+                {
+                  "eventId": "20261128",
+                  "raceId": "R01",
+                  "raceName": "〇11月28日未勝利戦(別定A)《ダート》",
+                  "grade": "未勝利",
+                  "finishPosition": 7,
+                  "last3F": ""
+                },
+                {
+                  "eventId": "20261125",
+                  "raceId": "R02",
+                  "raceName": "〇11月25日新馬戦(斤量なし)《ダート》",
+                  "grade": "新馬",
+                  "finishPosition": 7,
+                  "last3F": "31秒52"
+                }
+              ],
+              "firstCount": 0,
+              "secondCount": 0,
+              "thirdCount": 0
+            },
+            {
+              "frameNumber": 5,
+              "horseNumber": 9,
+              "horseId": "H000667",
+              "horseName": "カームジュベナイル♪【号】",
+              "ownerName": "無作為無為",
+              "jockeyName": "Sigure_Mia",
+              "previousRuns": [
+                {
+                  "eventId": "20261209",
+                  "raceId": "R01",
+                  "raceName": "未勝利戦《ダート》",
+                  "grade": "未勝利",
+                  "finishPosition": 4,
+                  "last3F": "32秒91"
+                },
+                {
+                  "eventId": "20261129_1",
+                  "raceId": "R01",
+                  "raceName": "〇11月29日未勝利戦(別定A)《芝》",
+                  "grade": "未勝利",
+                  "finishPosition": 6,
+                  "last3F": "33秒15"
+                }
+              ],
+              "firstCount": 0,
+              "secondCount": 0,
+              "thirdCount": 0
+            },
+            {
+              "frameNumber": 5,
+              "horseNumber": 10,
+              "horseId": "H000698",
+              "horseName": "ロッキーロード【号】",
+              "ownerName": "東雲れいあ",
+              "jockeyName": "東雲れいあ",
+              "previousRuns": [
+                {
+                  "eventId": "20261205",
+                  "raceId": "R04",
+                  "raceName": "未勝利戦《芝》",
+                  "grade": "未勝利",
+                  "finishPosition": 12,
+                  "last3F": "31秒71"
+                }
+              ],
+              "firstCount": 0,
+              "secondCount": 0,
+              "thirdCount": 0
+            },
+            {
+              "frameNumber": 6,
+              "horseNumber": 11,
               "horseId": "H000629",
               "horseName": "ラピドラピドホース【号】",
               "ownerName": "MiYaBi_o_o",
@@ -1730,122 +1895,6 @@
               ],
               "firstCount": 0,
               "secondCount": 1,
-              "thirdCount": 0
-            },
-            {
-              "frameNumber": 4,
-              "horseNumber": 8,
-              "horseId": "H000644",
-              "horseName": "カームヴェルデΨ【号】",
-              "ownerName": "なぎっちゅ。",
-              "jockeyName": "メデタイラー",
-              "previousRuns": [
-                {
-                  "eventId": "20261205",
-                  "raceId": "R01",
-                  "raceName": "未勝利戦《ダート》",
-                  "grade": "未勝利",
-                  "finishPosition": 10,
-                  "last3F": "31秒32"
-                },
-                {
-                  "eventId": "20261128",
-                  "raceId": "R03",
-                  "raceName": "〇11月28日新馬戦(斤量なし)《ダート》",
-                  "grade": "新馬",
-                  "finishPosition": 3,
-                  "last3F": "31秒76"
-                }
-              ],
-              "firstCount": 0,
-              "secondCount": 0,
-              "thirdCount": 1
-            },
-            {
-              "frameNumber": 5,
-              "horseNumber": 9,
-              "horseId": "H000718",
-              "horseName": "ルチカホームズ豊【号】",
-              "ownerName": "YuyaKuga",
-              "jockeyName": "YuyaKuga",
-              "previousRuns": [
-                {
-                  "eventId": "20261209",
-                  "raceId": "R03",
-                  "raceName": "G3 カトレアカップ《ダート》",
-                  "grade": "G3(別定B)",
-                  "finishPosition": 11,
-                  "last3F": "31秒39"
-                },
-                {
-                  "eventId": "20261206",
-                  "raceId": "R02",
-                  "raceName": "OP 初氷ステークス《ダート》",
-                  "grade": "OP(別定B)",
-                  "finishPosition": 3,
-                  "last3F": ""
-                },
-                {
-                  "eventId": "20261129_1",
-                  "raceId": "R02",
-                  "raceName": "〇11月29日未勝利戦(別定A)《ダート》",
-                  "grade": "未勝利",
-                  "finishPosition": 9,
-                  "last3F": "31秒22"
-                }
-              ],
-              "firstCount": 0,
-              "secondCount": 0,
-              "thirdCount": 1
-            },
-            {
-              "frameNumber": 5,
-              "horseNumber": 10,
-              "horseId": "H000691",
-              "horseName": "インブリードコワイ【号】",
-              "ownerName": "Teddy_Aoumi",
-              "jockeyName": "さば煮05",
-              "previousRuns": [
-                {
-                  "eventId": "20261128",
-                  "raceId": "R01",
-                  "raceName": "〇11月28日未勝利戦(別定A)《ダート》",
-                  "grade": "未勝利",
-                  "finishPosition": 7,
-                  "last3F": ""
-                },
-                {
-                  "eventId": "20261125",
-                  "raceId": "R02",
-                  "raceName": "〇11月25日新馬戦(斤量なし)《ダート》",
-                  "grade": "新馬",
-                  "finishPosition": 7,
-                  "last3F": "31秒52"
-                }
-              ],
-              "firstCount": 0,
-              "secondCount": 0,
-              "thirdCount": 0
-            },
-            {
-              "frameNumber": 6,
-              "horseNumber": 11,
-              "horseId": "H000698",
-              "horseName": "ロッキーロード【号】",
-              "ownerName": "東雲れいあ",
-              "jockeyName": "東雲れいあ",
-              "previousRuns": [
-                {
-                  "eventId": "20261205",
-                  "raceId": "R04",
-                  "raceName": "未勝利戦《芝》",
-                  "grade": "未勝利",
-                  "finishPosition": 12,
-                  "last3F": "31秒71"
-                }
-              ],
-              "firstCount": 0,
-              "secondCount": 0,
               "thirdCount": 0
             }
           ]
@@ -3120,7 +3169,7 @@
           "timeLabel": "21:10 - 22:40",
           "location": "",
           "description": "",
-          "status": "公開済",
+          "status": "出走表作成済",
           "officialManaged": true,
           "races": [
             {
@@ -3133,7 +3182,7 @@
               "condition": "予定開始時刻21:10。出走条件：未勝利馬（最大18頭 / 分割あり/別定A）。1馬主の出走頭数4頭まで。1着獲得賞金400万。寿命の進み：出走で 1（勝利時は 2）。予定開始時刻は前後する可能性があります。時間に余裕をもってイベントに来てください！",
               "firstPrize": 400,
               "displayCondition": "平安競馬場 / コース3（芝・3000m） / 予定開始時刻21:10。出走条件：未勝利馬（最大18頭 / 分割あり/別定A）。1馬主の出走頭数4頭まで。1着獲得賞金400万。寿命の進み：出走で 1（勝利時は 2）。予定開始時刻は前後する可能性があります。時間に余裕をもってイベントに来てください！",
-              "status": "公開済"
+              "status": "出走表作成済"
             },
             {
               "raceId": "R02",
@@ -3145,7 +3194,7 @@
               "condition": "予定開始時刻21:30。出走条件：なし（最大16頭 / 分割なし/別定B）。選定方法：賞金順抽選。1馬主の出走頭数4頭まで。1着獲得賞金1200万。寿命の進み：出走で 2（勝利時は 3）。予定開始時刻は前後する可能性があります。時間に余裕をもってイベントに来てください！",
               "firstPrize": 1200,
               "displayCondition": "平安競馬場 / コース6（ダート・1200m） / 予定開始時刻21:30。出走条件：なし（最大16頭 / 分割なし/別定B）。選定方法：賞金順抽選。1馬主の出走頭数4頭まで。1着獲得賞金1200万。寿命の進み：出走で 2（勝利時は 3）。予定開始時刻は前後する可能性があります。時間に余裕をもってイベントに来てください！",
-              "status": "公開済"
+              "status": "出走表作成済"
             },
             {
               "raceId": "R03",
@@ -3157,7 +3206,7 @@
               "condition": "予定開始時刻21:50。出走条件：なし（最大18頭 / 分割なし/定量）。選定方法：賞金順抽選。1馬主の出走頭数4頭まで。1着獲得賞金5200万。寿命の進み：出走で 3（勝利時は4）。5着までの馬に月末のG1への優先出走権が付与されます。予定開始時刻は前後する可能性があります。時間に余裕をもってイベントに来てください！",
               "firstPrize": 5200,
               "displayCondition": "平安競馬場 / コース3（芝・3000m） / 予定開始時刻21:50。出走条件：なし（最大18頭 / 分割なし/定量）。選定方法：賞金順抽選。1馬主の出走頭数4頭まで。1着獲得賞金5200万。寿命の進み：出走で 3（勝利時は4）。5着までの馬に月末のG1への優先出走権が付与されます。予定開始時刻は前後する可能性があります。時間に余裕をもってイベントに来てください！",
-              "status": "公開済"
+              "status": "出走表作成済"
             },
             {
               "raceId": "R04",
@@ -3169,7 +3218,7 @@
               "condition": "予定開始時刻22:10。出走条件：未勝利馬（最大16頭 / 分割あり/別定A）。1馬主の出走頭数4頭まで。1着獲得賞金400万。寿命の進み：出走で 1（勝利時は 2）。予定開始時刻は前後する可能性があります。時間に余裕をもってイベントに来てください！",
               "firstPrize": 400,
               "displayCondition": "平安競馬場 / コース6（ダート・1200m） / 予定開始時刻22:10。出走条件：未勝利馬（最大16頭 / 分割あり/別定A）。1馬主の出走頭数4頭まで。1着獲得賞金400万。寿命の進み：出走で 1（勝利時は 2）。予定開始時刻は前後する可能性があります。時間に余裕をもってイベントに来てください！",
-              "status": "公開済"
+              "status": "出走表作成済"
             }
           ]
         }
