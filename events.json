@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-10T15:44:42.673Z",
-  "generatedAtLabel": "2026/12/11 00:44",
+  "generatedAt": "2026-12-11T15:44:40.655Z",
+  "generatedAtLabel": "2026/12/12 00:44",
   "timezone": "Asia/Tokyo",
   "refreshAfterSeconds": 3600,
   "officialWebUrl": "https://vra-proj.web.app/races",
@@ -1240,8 +1240,8 @@
       "dateLabel": "12月11日（金）",
       "dayNumber": "11",
       "weekday": "金",
-      "isToday": true,
-      "isPast": false,
+      "isToday": false,
+      "isPast": true,
       "eventSummary": "21:00 - 22:00 初心者向け交流会",
       "events": [
         {
@@ -1263,7 +1263,7 @@
       "dateLabel": "12月12日（土）",
       "dayNumber": "12",
       "weekday": "土",
-      "isToday": false,
+      "isToday": true,
       "isPast": false,
       "eventSummary": "21:10 - 22:40 12月12日〇【平安競馬場】G2 白椿賞 他3レース",
       "events": [
