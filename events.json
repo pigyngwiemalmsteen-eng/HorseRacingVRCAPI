@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-12T14:44:40.399Z",
-  "generatedAtLabel": "2026/12/12 23:44",
+  "generatedAt": "2026-12-12T15:44:42.684Z",
+  "generatedAtLabel": "2026/12/13 00:44",
   "timezone": "Asia/Tokyo",
   "refreshAfterSeconds": 3600,
   "officialWebUrl": "https://vra-proj.web.app/races",
@@ -540,7 +540,7 @@
               ],
               "firstCount": 1,
               "secondCount": 1,
-              "thirdCount": 1
+              "thirdCount": 2
             },
             {
               "frameNumber": 1,
@@ -613,7 +613,7 @@
                 }
               ],
               "firstCount": 1,
-              "secondCount": 1,
+              "secondCount": 2,
               "thirdCount": 0
             },
             {
@@ -764,7 +764,7 @@
                   "last3F": "33秒08"
                 }
               ],
-              "firstCount": 0,
+              "firstCount": 1,
               "secondCount": 1,
               "thirdCount": 0
             },
@@ -1048,7 +1048,7 @@
               ],
               "firstCount": 0,
               "secondCount": 1,
-              "thirdCount": 0
+              "thirdCount": 1
             },
             {
               "frameNumber": 2,
@@ -1199,7 +1199,7 @@
                 }
               ],
               "firstCount": 1,
-              "secondCount": 0,
+              "secondCount": 1,
               "thirdCount": 0
             },
             {
@@ -1293,7 +1293,7 @@
                   "last3F": "32秒26"
                 }
               ],
-              "firstCount": 1,
+              "firstCount": 2,
               "secondCount": 0,
               "thirdCount": 0
             },
@@ -1705,7 +1705,7 @@
               ],
               "firstCount": 0,
               "secondCount": 0,
-              "thirdCount": 1
+              "thirdCount": 2
             },
             {
               "frameNumber": 3,
@@ -1836,7 +1836,7 @@
                 }
               ],
               "firstCount": 0,
-              "secondCount": 0,
+              "secondCount": 1,
               "thirdCount": 0
             },
             {
@@ -1856,7 +1856,7 @@
                   "last3F": "31秒71"
                 }
               ],
-              "firstCount": 0,
+              "firstCount": 1,
               "secondCount": 0,
               "thirdCount": 0
             },
@@ -3158,8 +3158,8 @@
       "dateLabel": "12月12日（土）",
       "dayNumber": "12",
       "weekday": "土",
-      "isToday": true,
-      "isPast": false,
+      "isToday": false,
+      "isPast": true,
       "eventSummary": "21:10 - 22:40 12月12日〇【平安競馬場】G2 白椿賞 他3レース",
       "events": [
         {
@@ -3230,7 +3230,7 @@
       "dateLabel": "12月13日（日）",
       "dayNumber": "13",
       "weekday": "日",
-      "isToday": false,
+      "isToday": true,
       "isPast": false,
       "eventSummary": "21:10 - 22:40 12月13日〇【平安競馬場】OP サジタリウスステークス 他3レース",
       "events": [
