@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-13T14:44:40.304Z",
-  "generatedAtLabel": "2026/12/13 23:44",
+  "generatedAt": "2026-12-13T15:44:40.626Z",
+  "generatedAtLabel": "2026/12/14 00:44",
   "timezone": "Asia/Tokyo",
   "refreshAfterSeconds": 3600,
   "officialWebUrl": "https://vra-proj.web.app/races",
@@ -59,7 +59,7 @@
                   "last3F": "33秒34"
                 }
               ],
-              "firstCount": 0,
+              "firstCount": 1,
               "secondCount": 0,
               "thirdCount": 1
             },
@@ -97,7 +97,7 @@
                 }
               ],
               "firstCount": 0,
-              "secondCount": 0,
+              "secondCount": 1,
               "thirdCount": 0
             },
             {
@@ -139,7 +139,7 @@
               ],
               "firstCount": 0,
               "secondCount": 0,
-              "thirdCount": 1
+              "thirdCount": 2
             },
             {
               "frameNumber": 3,
@@ -942,7 +942,7 @@
               ],
               "firstCount": 0,
               "secondCount": 1,
-              "thirdCount": 0
+              "thirdCount": 1
             },
             {
               "frameNumber": 2,
@@ -1068,7 +1068,7 @@
                   "last3F": "30秒80"
                 }
               ],
-              "firstCount": 0,
+              "firstCount": 1,
               "secondCount": 0,
               "thirdCount": 0
             },
@@ -1209,7 +1209,7 @@
                 }
               ],
               "firstCount": 0,
-              "secondCount": 0,
+              "secondCount": 1,
               "thirdCount": 0
             },
             {
@@ -1696,253 +1696,6 @@
   "defaultStartIndex": 28,
   "visibleDayCount": 28,
   "days": [
-    {
-      "dateKey": "2026-11-09",
-      "displayDate": "2026.11.09",
-      "dateLabel": "11月9日（月）",
-      "dayNumber": "9",
-      "weekday": "月",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "予定なし",
-      "events": []
-    },
-    {
-      "dateKey": "2026-11-10",
-      "displayDate": "2026.11.10",
-      "dateLabel": "11月10日（火）",
-      "dayNumber": "10",
-      "weekday": "火",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "予定なし",
-      "events": []
-    },
-    {
-      "dateKey": "2026-11-11",
-      "displayDate": "2026.11.11",
-      "dateLabel": "11月11日（水）",
-      "dayNumber": "11",
-      "weekday": "水",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "21:30 - 22:00 11月11日〇未勝利戦 ダート ケンターキー競馬場 ほか2件",
-      "events": [
-        {
-          "calendarEventId": "",
-          "eventId": "20261111_1",
-          "title": "11月11日〇未勝利戦 ダート ケンターキー競馬場",
-          "timeLabel": "21:30 - 22:00",
-          "location": "",
-          "description": "",
-          "status": "公開済",
-          "officialManaged": true,
-          "races": [
-            {
-              "raceId": "R01",
-              "raceNo": "1R",
-              "raceName": "〇11月11日未勝利戦(別定A)ケンターキー1600",
-              "grade": "未勝利",
-              "track": "ダート",
-              "course": "コース2",
-              "condition": "予定開始時刻21:30。最大出走頭数18頭。分割あり。馬条件：仮想中央競馬で一着を取った事ない馬。一着獲得賞金400万。",
-              "firstPrize": 400,
-              "displayCondition": "ダート / コース2 / 予定開始時刻21:30。最大出走頭数18頭。分割あり。馬条件：仮想中央競馬で一着を取った事ない馬。一着獲得賞金400万。",
-              "status": "公開済"
-            }
-          ]
-        },
-        {
-          "calendarEventId": "69fihl96vgt1mvemka8kqjtigk@google.com",
-          "eventId": "",
-          "title": "定期交流会",
-          "timeLabel": "22:00 - 23:00",
-          "location": "",
-          "description": "",
-          "status": "",
-          "officialManaged": false,
-          "races": []
-        },
-        {
-          "calendarEventId": "",
-          "eventId": "20261111",
-          "title": "11月11日〇G3戦 ダート ケンターキー競馬場",
-          "timeLabel": "22:00 - 22:30",
-          "location": "",
-          "description": "",
-          "status": "出走表作成済",
-          "officialManaged": true,
-          "races": [
-            {
-              "raceId": "R01",
-              "raceNo": "2R",
-              "raceName": "〇G3(別定B) 立冬ステークス ケンターキー1600",
-              "grade": "G3(別定B)",
-              "track": "ダート",
-              "course": "コース2",
-              "condition": "予定開始時刻22:00。最大出走頭数18頭。賞金順で出走抽選。分割なし。馬条件：なし。抽選に外れた場合同日の未勝利戦へ登録できます。一着獲得賞金2400万。",
-              "firstPrize": 2400,
-              "displayCondition": "ダート / コース2 / 予定開始時刻22:00。最大出走頭数18頭。賞金順で出走抽選。分割なし。馬条件：なし。抽選に外れた場合同日の未勝利戦へ登録できます。一着獲得賞金2400万。",
-              "status": "出走表作成済"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "dateKey": "2026-11-12",
-      "displayDate": "2026.11.12",
-      "dateLabel": "11月12日（木）",
-      "dayNumber": "12",
-      "weekday": "木",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "予定なし",
-      "events": []
-    },
-    {
-      "dateKey": "2026-11-13",
-      "displayDate": "2026.11.13",
-      "dateLabel": "11月13日（金）",
-      "dayNumber": "13",
-      "weekday": "金",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "21:00 - 22:00 初心者向け交流会",
-      "events": [
-        {
-          "calendarEventId": "014ino7fbmq8pa49q9erhlcgk2@google.com",
-          "eventId": "",
-          "title": "初心者向け交流会",
-          "timeLabel": "21:00 - 22:00",
-          "location": "",
-          "description": "",
-          "status": "",
-          "officialManaged": false,
-          "races": []
-        }
-      ]
-    },
-    {
-      "dateKey": "2026-11-14",
-      "displayDate": "2026.11.14",
-      "dateLabel": "11月14日（土）",
-      "dayNumber": "14",
-      "weekday": "土",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "21:30 - 22:00 11月14日〇未勝利戦 芝 トンキョー競馬場 ほか1件",
-      "events": [
-        {
-          "calendarEventId": "",
-          "eventId": "20261114_1",
-          "title": "11月14日〇未勝利戦 芝 トンキョー競馬場",
-          "timeLabel": "21:30 - 22:00",
-          "location": "",
-          "description": "",
-          "status": "公開済",
-          "officialManaged": true,
-          "races": [
-            {
-              "raceId": "R01",
-              "raceNo": "1R",
-              "raceName": "〇11月14日未勝利戦(別定A)トンキョー1600",
-              "grade": "未勝利",
-              "track": "トンキョー競馬場",
-              "course": "コース3（芝・1600m）",
-              "condition": "予定開始時刻21:30。最大出走頭数18頭。分割あり。馬条件：仮想中央競馬で一着を取った事ない馬。一着獲得賞金400万。",
-              "firstPrize": 400,
-              "displayCondition": "トンキョー競馬場 / コース3（芝・1600m） / 予定開始時刻21:30。最大出走頭数18頭。分割あり。馬条件：仮想中央競馬で一着を取った事ない馬。一着獲得賞金400万。",
-              "status": "公開済"
-            }
-          ]
-        },
-        {
-          "calendarEventId": "",
-          "eventId": "20261114",
-          "title": "11月14日〇OP戦 芝 トンキョー競馬場",
-          "timeLabel": "22:00 - 22:30",
-          "location": "",
-          "description": "",
-          "status": "公開済",
-          "officialManaged": true,
-          "races": [
-            {
-              "raceId": "R01",
-              "raceNo": "2R",
-              "raceName": "〇OP(別定B) マカレル賞 トンキョー1600",
-              "grade": "OP(別定B)",
-              "track": "トンキョー競馬場",
-              "course": "コース3（芝・1600m）",
-              "condition": "予定開始時刻22:00。最大出走頭数18頭。賞金順で出走抽選。分割なし。馬条件：なし。抽選に外れた場合同日の未勝利戦へ登録できます。一着獲得賞金1200万。",
-              "firstPrize": 1200,
-              "displayCondition": "トンキョー競馬場 / コース3（芝・1600m） / 予定開始時刻22:00。最大出走頭数18頭。賞金順で出走抽選。分割なし。馬条件：なし。抽選に外れた場合同日の未勝利戦へ登録できます。一着獲得賞金1200万。",
-              "status": "公開済"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "dateKey": "2026-11-15",
-      "displayDate": "2026.11.15",
-      "dateLabel": "11月15日（日）",
-      "dayNumber": "15",
-      "weekday": "日",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "21:30 - 22:00 11月15日〇未勝利戦 ダート ケンターキー競馬場 ほか1件",
-      "events": [
-        {
-          "calendarEventId": "",
-          "eventId": "20261115_1",
-          "title": "11月15日〇未勝利戦 ダート ケンターキー競馬場",
-          "timeLabel": "21:30 - 22:00",
-          "location": "",
-          "description": "",
-          "status": "公開済",
-          "officialManaged": true,
-          "races": [
-            {
-              "raceId": "R01",
-              "raceNo": "1R",
-              "raceName": "〇11月15日未勝利戦(別定A)ケンターキー2000",
-              "grade": "未勝利",
-              "track": "ケンターキー競馬場",
-              "course": "コース1（ダート・2000m）",
-              "condition": "予定開始時刻21:30。最大出走頭数18頭。分割あり。馬条件：仮想中央競馬で一着を取った事ない馬。一着獲得賞金400万。",
-              "firstPrize": 400,
-              "displayCondition": "ケンターキー競馬場 / コース1（ダート・2000m） / 予定開始時刻21:30。最大出走頭数18頭。分割あり。馬条件：仮想中央競馬で一着を取った事ない馬。一着獲得賞金400万。",
-              "status": "公開済"
-            }
-          ]
-        },
-        {
-          "calendarEventId": "",
-          "eventId": "20261115",
-          "title": "11月15日〇G2戦 ダート ケンターキー競馬",
-          "timeLabel": "22:00 - 22:30",
-          "location": "",
-          "description": "",
-          "status": "公開済",
-          "officialManaged": true,
-          "races": [
-            {
-              "raceId": "R01",
-              "raceNo": "2R",
-              "raceName": "〇G2(定量)砂海盃 ケンターキー2000",
-              "grade": "G2(定量)",
-              "track": "ケンターキー競馬場",
-              "course": "コース1（ダート・2000m）",
-              "condition": "予定開始時刻22:00。最大出走頭数18頭。賞金順で出走抽選。分割なし。馬条件：なし。抽選に外れた場合同日の未勝利戦へ登録できます。5着までの馬に月末のG1への優先出走権が付与されます。一着獲得賞金5200万。",
-              "firstPrize": 5200,
-              "displayCondition": "ケンターキー競馬場 / コース1（ダート・2000m） / 予定開始時刻22:00。最大出走頭数18頭。賞金順で出走抽選。分割なし。馬条件：なし。抽選に外れた場合同日の未勝利戦へ登録できます。5着までの馬に月末のG1への優先出走権が付与されます。一着獲得賞金5200万。",
-              "status": "公開済"
-            }
-          ]
-        }
-      ]
-    },
     {
       "dateKey": "2026-11-16",
       "displayDate": "2026.11.16",
@@ -3021,8 +2774,8 @@
       "dateLabel": "12月13日（日）",
       "dayNumber": "13",
       "weekday": "日",
-      "isToday": true,
-      "isPast": false,
+      "isToday": false,
+      "isPast": true,
       "eventSummary": "21:10 - 22:40 12月13日〇【平安競馬場】OP サジタリウスステークス 他3レース",
       "events": [
         {
@@ -3093,7 +2846,7 @@
       "dateLabel": "12月14日（月）",
       "dayNumber": "14",
       "weekday": "月",
-      "isToday": false,
+      "isToday": true,
       "isPast": false,
       "eventSummary": "予定なし",
       "events": []
@@ -3788,6 +3541,107 @@
       "displayDate": "2027.01.31",
       "dateLabel": "1月31日（日）",
       "dayNumber": "31",
+      "weekday": "日",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "予定なし",
+      "events": []
+    },
+    {
+      "dateKey": "2027-02-01",
+      "displayDate": "2027.02.01",
+      "dateLabel": "2月1日（月）",
+      "dayNumber": "1",
+      "weekday": "月",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "予定なし",
+      "events": []
+    },
+    {
+      "dateKey": "2027-02-02",
+      "displayDate": "2027.02.02",
+      "dateLabel": "2月2日（火）",
+      "dayNumber": "2",
+      "weekday": "火",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "予定なし",
+      "events": []
+    },
+    {
+      "dateKey": "2027-02-03",
+      "displayDate": "2027.02.03",
+      "dateLabel": "2月3日（水）",
+      "dayNumber": "3",
+      "weekday": "水",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "22:00 - 23:00 定期交流会",
+      "events": [
+        {
+          "calendarEventId": "69fihl96vgt1mvemka8kqjtigk@google.com",
+          "eventId": "",
+          "title": "定期交流会",
+          "timeLabel": "22:00 - 23:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": false,
+          "races": []
+        }
+      ]
+    },
+    {
+      "dateKey": "2027-02-04",
+      "displayDate": "2027.02.04",
+      "dateLabel": "2月4日（木）",
+      "dayNumber": "4",
+      "weekday": "木",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "予定なし",
+      "events": []
+    },
+    {
+      "dateKey": "2027-02-05",
+      "displayDate": "2027.02.05",
+      "dateLabel": "2月5日（金）",
+      "dayNumber": "5",
+      "weekday": "金",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "21:00 - 22:00 初心者向け交流会",
+      "events": [
+        {
+          "calendarEventId": "014ino7fbmq8pa49q9erhlcgk2@google.com",
+          "eventId": "",
+          "title": "初心者向け交流会",
+          "timeLabel": "21:00 - 22:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": false,
+          "races": []
+        }
+      ]
+    },
+    {
+      "dateKey": "2027-02-06",
+      "displayDate": "2027.02.06",
+      "dateLabel": "2月6日（土）",
+      "dayNumber": "6",
+      "weekday": "土",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "予定なし",
+      "events": []
+    },
+    {
+      "dateKey": "2027-02-07",
+      "displayDate": "2027.02.07",
+      "dateLabel": "2月7日（日）",
+      "dayNumber": "7",
       "weekday": "日",
       "isToday": false,
       "isPast": false,
