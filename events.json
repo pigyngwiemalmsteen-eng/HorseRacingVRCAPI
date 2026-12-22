@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-21T15:44:40.405Z",
-  "generatedAtLabel": "2026/12/22 00:44",
+  "generatedAt": "2026-12-22T15:44:41.026Z",
+  "generatedAtLabel": "2026/12/23 00:44",
   "timezone": "Asia/Tokyo",
   "refreshAfterSeconds": 3600,
   "officialWebUrl": "https://vra-proj.web.app/races",
@@ -2675,8 +2675,8 @@
       "dateLabel": "12月22日（火）",
       "dayNumber": "22",
       "weekday": "火",
-      "isToday": true,
-      "isPast": false,
+      "isToday": false,
+      "isPast": true,
       "eventSummary": "予定なし",
       "events": []
     },
@@ -2686,7 +2686,7 @@
       "dateLabel": "12月23日（水）",
       "dayNumber": "23",
       "weekday": "水",
-      "isToday": false,
+      "isToday": true,
       "isPast": false,
       "eventSummary": "22:00 - 23:00 定期交流会",
       "events": [
