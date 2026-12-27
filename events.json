@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-26T15:44:42.747Z",
-  "generatedAtLabel": "2026/12/27 00:44",
+  "generatedAt": "2026-12-27T15:44:40.887Z",
+  "generatedAtLabel": "2026/12/28 00:44",
   "timezone": "Asia/Tokyo",
   "refreshAfterSeconds": 3600,
   "officialWebUrl": "https://vra-proj.web.app/races",
@@ -1697,301 +1697,6 @@
   "visibleDayCount": 28,
   "days": [
     {
-      "dateKey": "2026-11-23",
-      "displayDate": "2026.11.23",
-      "dateLabel": "11月23日（月）",
-      "dayNumber": "23",
-      "weekday": "月",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "予定なし",
-      "events": []
-    },
-    {
-      "dateKey": "2026-11-24",
-      "displayDate": "2026.11.24",
-      "dateLabel": "11月24日（火）",
-      "dayNumber": "24",
-      "weekday": "火",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "予定なし",
-      "events": []
-    },
-    {
-      "dateKey": "2026-11-25",
-      "displayDate": "2026.11.25",
-      "dateLabel": "11月25日（水）",
-      "dayNumber": "25",
-      "weekday": "水",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "21:10 - 22:50 11月25日〇【桜坂競馬場】OP アルカディア賞《ダート》（他3レース） ほか1件",
-      "events": [
-        {
-          "calendarEventId": "",
-          "eventId": "20261125",
-          "title": "11月25日〇【桜坂競馬場】OP アルカディア賞《ダート》（他3レース）",
-          "timeLabel": "21:10 - 22:50",
-          "location": "",
-          "description": "",
-          "status": "公開済",
-          "officialManaged": true,
-          "races": [
-            {
-              "raceId": "R01",
-              "raceNo": "1R",
-              "raceName": "〇11月25日未勝利戦(別定A)《芝》",
-              "grade": "未勝利",
-              "track": "桜坂競馬場",
-              "course": "コース1（芝・1600m）",
-              "condition": "予定開始時刻21:10。出走条件：未勝利馬（最大18頭 / 分割なし）。選定方法：賞金不問の【完全抽選】。1馬主の出走頭数4頭まで。1着獲得賞金400万。寿命の進み：出走で 1（勝利時は 2）。",
-              "firstPrize": 400,
-              "displayCondition": "桜坂競馬場 / コース1（芝・1600m） / 予定開始時刻21:10。出走条件：未勝利馬（最大18頭 / 分割なし）。選定方法：賞金不問の【完全抽選】。1馬主の出走頭数4頭まで。1着獲得賞金400万。寿命の進み：出走で 1（勝利時は 2）。",
-              "status": "公開済"
-            },
-            {
-              "raceId": "R02",
-              "raceNo": "2R",
-              "raceName": "〇11月25日新馬戦(斤量なし)《ダート》",
-              "grade": "新馬",
-              "track": "桜坂競馬場",
-              "course": "コース4（ダート・1800m）",
-              "condition": "予定開始時刻21:25。出走条件：仮想中央競馬のレースに1回も出ていない馬（最大12頭 / 分割あり）。1馬主の出走頭数4頭まで。1着獲得賞金440万。寿命の進み：出走で 1（勝利時は 2）。",
-              "firstPrize": 440,
-              "displayCondition": "桜坂競馬場 / コース4（ダート・1800m） / 予定開始時刻21:25。出走条件：仮想中央競馬のレースに1回も出ていない馬（最大12頭 / 分割あり）。1馬主の出走頭数4頭まで。1着獲得賞金440万。寿命の進み：出走で 1（勝利時は 2）。",
-              "status": "公開済"
-            },
-            {
-              "raceId": "R03",
-              "raceNo": "3R",
-              "raceName": "〇11月25日新馬戦(斤量なし)《芝》",
-              "grade": "新馬",
-              "track": "桜坂競馬場",
-              "course": "コース1（芝・1600m）",
-              "condition": "予定開始時刻22:00。出走条件：仮想中央競馬のレースに1回も出ていない馬（最大12頭 / 分割あり）。1馬主の出走頭数4頭まで。1着獲得賞金440万。寿命の進み：出走で 1（勝利時は 2）。",
-              "firstPrize": 440,
-              "displayCondition": "桜坂競馬場 / コース1（芝・1600m） / 予定開始時刻22:00。出走条件：仮想中央競馬のレースに1回も出ていない馬（最大12頭 / 分割あり）。1馬主の出走頭数4頭まで。1着獲得賞金440万。寿命の進み：出走で 1（勝利時は 2）。",
-              "status": "公開済"
-            },
-            {
-              "raceId": "R04",
-              "raceNo": "4R",
-              "raceName": "〇11月25日OP(別定B)アルカディア賞《ダート》",
-              "grade": "OP(別定B)",
-              "track": "桜坂競馬場",
-              "course": "コース4（ダート・1800m）",
-              "condition": "予定開始時刻22:35。出走条件：なし（最大18頭 / 分割なし）。選定方法：賞金順抽選。1馬主の出走頭数4頭まで。1着獲得賞金1200万。寿命の進み：出走で 2（勝利時は3）。",
-              "firstPrize": 1200,
-              "displayCondition": "桜坂競馬場 / コース4（ダート・1800m） / 予定開始時刻22:35。出走条件：なし（最大18頭 / 分割なし）。選定方法：賞金順抽選。1馬主の出走頭数4頭まで。1着獲得賞金1200万。寿命の進み：出走で 2（勝利時は3）。",
-              "status": "公開済"
-            }
-          ]
-        },
-        {
-          "calendarEventId": "69fihl96vgt1mvemka8kqjtigk@google.com",
-          "eventId": "",
-          "title": "定期交流会",
-          "timeLabel": "22:00 - 23:00",
-          "location": "",
-          "description": "",
-          "status": "",
-          "officialManaged": false,
-          "races": []
-        }
-      ]
-    },
-    {
-      "dateKey": "2026-11-26",
-      "displayDate": "2026.11.26",
-      "dateLabel": "11月26日（木）",
-      "dayNumber": "26",
-      "weekday": "木",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "予定なし",
-      "events": []
-    },
-    {
-      "dateKey": "2026-11-27",
-      "displayDate": "2026.11.27",
-      "dateLabel": "11月27日（金）",
-      "dayNumber": "27",
-      "weekday": "金",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "21:00 - 22:00 初心者向け交流会",
-      "events": [
-        {
-          "calendarEventId": "014ino7fbmq8pa49q9erhlcgk2@google.com",
-          "eventId": "",
-          "title": "初心者向け交流会",
-          "timeLabel": "21:00 - 22:00",
-          "location": "",
-          "description": "",
-          "status": "",
-          "officialManaged": false,
-          "races": []
-        }
-      ]
-    },
-    {
-      "dateKey": "2026-11-28",
-      "displayDate": "2026.11.28",
-      "dateLabel": "11月28日（土）",
-      "dayNumber": "28",
-      "weekday": "土",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "21:10 - 22:50 11月28日〇【桜坂競馬場】G3 ブラックフライデーステークス《芝》（他3レース）",
-      "events": [
-        {
-          "calendarEventId": "",
-          "eventId": "20261128",
-          "title": "11月28日〇【桜坂競馬場】G3 ブラックフライデーステークス《芝》（他3レース）",
-          "timeLabel": "21:10 - 22:50",
-          "location": "",
-          "description": "",
-          "status": "公開済",
-          "officialManaged": true,
-          "races": [
-            {
-              "raceId": "R01",
-              "raceNo": "1R",
-              "raceName": "〇11月28日未勝利戦(別定A)《ダート》",
-              "grade": "未勝利",
-              "track": "桜坂競馬場",
-              "course": "コース6（ダート・1400m）",
-              "condition": "予定開始時刻21:10。出走条件：未勝利馬（最大18頭 / 分割なし）。選定方法：賞金不問の【完全抽選】。1馬主の出走頭数4頭まで。1着獲得賞金400万。寿命の進み：出走で 1（勝利時は 2）。",
-              "firstPrize": 400,
-              "displayCondition": "桜坂競馬場 / コース6（ダート・1400m） / 予定開始時刻21:10。出走条件：未勝利馬（最大18頭 / 分割なし）。選定方法：賞金不問の【完全抽選】。1馬主の出走頭数4頭まで。1着獲得賞金400万。寿命の進み：出走で 1（勝利時は 2）。",
-              "status": "公開済"
-            },
-            {
-              "raceId": "R02",
-              "raceNo": "2R",
-              "raceName": "〇11月28日新馬戦(斤量なし)《芝》",
-              "grade": "新馬",
-              "track": "桜坂競馬場",
-              "course": "コース5（芝・2200m）",
-              "condition": "予定開始時刻21:25。出走条件：仮想中央競馬のレースに1回も出ていない馬（最大12頭 / 分割あり）。1馬主の出走頭数4頭まで。1着獲得賞金440万。寿命の進み：出走で 1（勝利時は 2）。",
-              "firstPrize": 440,
-              "displayCondition": "桜坂競馬場 / コース5（芝・2200m） / 予定開始時刻21:25。出走条件：仮想中央競馬のレースに1回も出ていない馬（最大12頭 / 分割あり）。1馬主の出走頭数4頭まで。1着獲得賞金440万。寿命の進み：出走で 1（勝利時は 2）。",
-              "status": "公開済"
-            },
-            {
-              "raceId": "R03",
-              "raceNo": "3R",
-              "raceName": "〇11月28日新馬戦(斤量なし)《ダート》",
-              "grade": "新馬",
-              "track": "桜坂競馬場",
-              "course": "コース6（ダート・1400m）",
-              "condition": "予定開始時刻22:00。出走条件：仮想中央競馬のレースに1回も出ていない馬（最大12頭 / 分割あり）。1馬主の出走頭数4頭まで。1着獲得賞金440万。寿命の進み：出走で 1（勝利時は 2）。",
-              "firstPrize": 440,
-              "displayCondition": "桜坂競馬場 / コース6（ダート・1400m） / 予定開始時刻22:00。出走条件：仮想中央競馬のレースに1回も出ていない馬（最大12頭 / 分割あり）。1馬主の出走頭数4頭まで。1着獲得賞金440万。寿命の進み：出走で 1（勝利時は 2）。",
-              "status": "公開済"
-            },
-            {
-              "raceId": "R04",
-              "raceNo": "4R",
-              "raceName": "〇11月28日G3(別定B)ブラックフライデーステークス《芝》",
-              "grade": "G3(別定B)",
-              "track": "桜坂競馬場",
-              "course": "コース5（芝・2200m）",
-              "condition": "予定開始時刻22:35。出走条件：なし（最大18頭 / 分割なし）。選定方法：賞金順抽選。1馬主の出走頭数4頭まで。1着獲得賞金2400万。寿命の進み：出走で 2（勝利時は3）。",
-              "firstPrize": 2400,
-              "displayCondition": "桜坂競馬場 / コース5（芝・2200m） / 予定開始時刻22:35。出走条件：なし（最大18頭 / 分割なし）。選定方法：賞金順抽選。1馬主の出走頭数4頭まで。1着獲得賞金2400万。寿命の進み：出走で 2（勝利時は3）。",
-              "status": "公開済"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "dateKey": "2026-11-29",
-      "displayDate": "2026.11.29",
-      "dateLabel": "11月29日（日）",
-      "dayNumber": "29",
-      "weekday": "日",
-      "isToday": false,
-      "isPast": true,
-      "eventSummary": "21:10 - 22:10 11月29日〇【桜坂競馬場】G3 オイシイマンゴーメモリアル《芝》（他2レース） ほか1件",
-      "events": [
-        {
-          "calendarEventId": "",
-          "eventId": "20261129_1",
-          "title": "11月29日〇【桜坂競馬場】G3 オイシイマンゴーメモリアル《芝》（他2レース）",
-          "timeLabel": "21:10 - 22:10",
-          "location": "",
-          "description": "",
-          "status": "出走表作成済",
-          "officialManaged": true,
-          "races": [
-            {
-              "raceId": "R01",
-              "raceNo": "1R",
-              "raceName": "〇11月29日未勝利戦(別定A)《芝》",
-              "grade": "未勝利",
-              "track": "桜坂競馬場",
-              "course": "コース2（芝・2000m）",
-              "condition": "予定開始時刻21:10。出走条件：未勝利馬（最大18頭 / 分割なし）。選定方法：賞金不問の【完全抽選】。1馬主の出走頭数4頭まで。1着獲得賞金400万。寿命の進み：出走で 1（勝利時は 2）。",
-              "firstPrize": 400,
-              "displayCondition": "桜坂競馬場 / コース2（芝・2000m） / 予定開始時刻21:10。出走条件：未勝利馬（最大18頭 / 分割なし）。選定方法：賞金不問の【完全抽選】。1馬主の出走頭数4頭まで。1着獲得賞金400万。寿命の進み：出走で 1（勝利時は 2）。",
-              "status": "出走表作成済"
-            },
-            {
-              "raceId": "R02",
-              "raceNo": "2R",
-              "raceName": "〇11月29日未勝利戦(別定A)《ダート》",
-              "grade": "未勝利",
-              "track": "桜坂競馬場",
-              "course": "コース4（ダート・1800m）",
-              "condition": "予定開始時刻21:30。出走条件：未勝利馬（最大18頭 / 分割なし）。選定方法：賞金不問の【完全抽選】。1馬主の出走頭数4頭まで。1着獲得賞金400万。寿命の進み：出走で 1（勝利時は 2）。",
-              "firstPrize": 400,
-              "displayCondition": "桜坂競馬場 / コース4（ダート・1800m） / 予定開始時刻21:30。出走条件：未勝利馬（最大18頭 / 分割なし）。選定方法：賞金不問の【完全抽選】。1馬主の出走頭数4頭まで。1着獲得賞金400万。寿命の進み：出走で 1（勝利時は 2）。",
-              "status": "出走表作成済"
-            },
-            {
-              "raceId": "R03",
-              "raceNo": "3R",
-              "raceName": "〇11月29日G3(別定C)オイシイマンゴーメモリアル《芝》",
-              "grade": "G3(別定C)",
-              "track": "桜坂競馬場",
-              "course": "コース2（芝・2000m）",
-              "condition": "予定開始時刻21:50。出走条件：なし（最大18頭 / 分割なし）。選定方法：賞金順抽選。1馬主の出走頭数4頭まで。1着獲得賞金3600万。寿命の進み：出走で 2（勝利時は3）。",
-              "firstPrize": 3600,
-              "displayCondition": "桜坂競馬場 / コース2（芝・2000m） / 予定開始時刻21:50。出走条件：なし（最大18頭 / 分割なし）。選定方法：賞金順抽選。1馬主の出走頭数4頭まで。1着獲得賞金3600万。寿命の進み：出走で 2（勝利時は3）。",
-              "status": "出走表作成済"
-            }
-          ]
-        },
-        {
-          "calendarEventId": "",
-          "eventId": "20261129",
-          "title": "11月29日〇【桜坂競馬場】G1 VRダートダービー《ダート》",
-          "timeLabel": "22:10 - 22:40",
-          "location": "",
-          "description": "",
-          "status": "公開済",
-          "officialManaged": true,
-          "races": [
-            {
-              "raceId": "R01",
-              "raceNo": "4R",
-              "raceName": "〇G1戦(定量)VRダートダービー《ダート》",
-              "grade": "G1",
-              "track": "桜坂競馬場",
-              "course": "コース4（ダート・1800m）",
-              "condition": "予定開始時刻22:10。出走条件：なし（最大18頭 / 分割なし）。選定方法：優先出走権を持っている馬が優先。他の枠は賞金順抽選。1着獲得賞金20000万。寿命の進み：出走で 3（勝利時は4）。",
-              "firstPrize": 20000,
-              "displayCondition": "桜坂競馬場 / コース4（ダート・1800m） / 予定開始時刻22:10。出走条件：なし（最大18頭 / 分割なし）。選定方法：優先出走権を持っている馬が優先。他の枠は賞金順抽選。1着獲得賞金20000万。寿命の進み：出走で 3（勝利時は4）。",
-              "status": "公開済"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "dateKey": "2026-11-30",
       "displayDate": "2026.11.30",
       "dateLabel": "11月30日（月）",
@@ -2754,8 +2459,8 @@
       "dateLabel": "12月27日（日）",
       "dayNumber": "27",
       "weekday": "日",
-      "isToday": true,
-      "isPast": false,
+      "isToday": false,
+      "isPast": true,
       "eventSummary": "予定なし",
       "events": []
     },
@@ -2765,7 +2470,7 @@
       "dateLabel": "12月28日（月）",
       "dayNumber": "28",
       "weekday": "月",
-      "isToday": false,
+      "isToday": true,
       "isPast": false,
       "eventSummary": "予定なし",
       "events": []
@@ -3460,6 +3165,107 @@
       "displayDate": "2027.02.14",
       "dateLabel": "2月14日（日）",
       "dayNumber": "14",
+      "weekday": "日",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "予定なし",
+      "events": []
+    },
+    {
+      "dateKey": "2027-02-15",
+      "displayDate": "2027.02.15",
+      "dateLabel": "2月15日（月）",
+      "dayNumber": "15",
+      "weekday": "月",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "予定なし",
+      "events": []
+    },
+    {
+      "dateKey": "2027-02-16",
+      "displayDate": "2027.02.16",
+      "dateLabel": "2月16日（火）",
+      "dayNumber": "16",
+      "weekday": "火",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "予定なし",
+      "events": []
+    },
+    {
+      "dateKey": "2027-02-17",
+      "displayDate": "2027.02.17",
+      "dateLabel": "2月17日（水）",
+      "dayNumber": "17",
+      "weekday": "水",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "22:00 - 23:00 定期交流会",
+      "events": [
+        {
+          "calendarEventId": "69fihl96vgt1mvemka8kqjtigk@google.com",
+          "eventId": "",
+          "title": "定期交流会",
+          "timeLabel": "22:00 - 23:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": false,
+          "races": []
+        }
+      ]
+    },
+    {
+      "dateKey": "2027-02-18",
+      "displayDate": "2027.02.18",
+      "dateLabel": "2月18日（木）",
+      "dayNumber": "18",
+      "weekday": "木",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "予定なし",
+      "events": []
+    },
+    {
+      "dateKey": "2027-02-19",
+      "displayDate": "2027.02.19",
+      "dateLabel": "2月19日（金）",
+      "dayNumber": "19",
+      "weekday": "金",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "21:00 - 22:00 初心者向け交流会",
+      "events": [
+        {
+          "calendarEventId": "014ino7fbmq8pa49q9erhlcgk2@google.com",
+          "eventId": "",
+          "title": "初心者向け交流会",
+          "timeLabel": "21:00 - 22:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": false,
+          "races": []
+        }
+      ]
+    },
+    {
+      "dateKey": "2027-02-20",
+      "displayDate": "2027.02.20",
+      "dateLabel": "2月20日（土）",
+      "dayNumber": "20",
+      "weekday": "土",
+      "isToday": false,
+      "isPast": false,
+      "eventSummary": "予定なし",
+      "events": []
+    },
+    {
+      "dateKey": "2027-02-21",
+      "displayDate": "2027.02.21",
+      "dateLabel": "2月21日（日）",
+      "dayNumber": "21",
       "weekday": "日",
       "isToday": false,
       "isPast": false,
