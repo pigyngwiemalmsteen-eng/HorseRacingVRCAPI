@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-01T15:44:41.673Z",
-  "generatedAtLabel": "2027/01/02 00:44",
+  "generatedAt": "2027-01-02T15:44:41.252Z",
+  "generatedAtLabel": "2027/01/03 00:44",
   "timezone": "Asia/Tokyo",
   "refreshAfterSeconds": 3600,
   "officialWebUrl": "https://vra-proj.web.app/races",
@@ -2549,8 +2549,8 @@
       "dateLabel": "1月2日（土）",
       "dayNumber": "2",
       "weekday": "土",
-      "isToday": true,
-      "isPast": false,
+      "isToday": false,
+      "isPast": true,
       "eventSummary": "予定なし",
       "events": []
     },
@@ -2560,7 +2560,7 @@
       "dateLabel": "1月3日（日）",
       "dayNumber": "3",
       "weekday": "日",
-      "isToday": false,
+      "isToday": true,
       "isPast": false,
       "eventSummary": "予定なし",
       "events": []
@@ -2652,8 +2652,20 @@
       "weekday": "土",
       "isToday": false,
       "isPast": false,
-      "eventSummary": "予定なし",
-      "events": []
+      "eventSummary": "21:10 - 23:00 1月9日【とりのす競馬場・ケンターキー競馬場】",
+      "events": [
+        {
+          "calendarEventId": "",
+          "eventId": "20270109",
+          "title": "1月9日【とりのす競馬場・ケンターキー競馬場】",
+          "timeLabel": "21:10 - 23:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": true,
+          "races": []
+        }
+      ]
     },
     {
       "dateKey": "2027-01-10",
@@ -2663,8 +2675,20 @@
       "weekday": "日",
       "isToday": false,
       "isPast": false,
-      "eventSummary": "予定なし",
-      "events": []
+      "eventSummary": "21:10 - 23:00 1月10日【とりのす競馬場・ケンターキー競馬場】VRC金杯(G3)スピリットサークルアニメ放送記念(L)",
+      "events": [
+        {
+          "calendarEventId": "",
+          "eventId": "20270110",
+          "title": "1月10日【とりのす競馬場・ケンターキー競馬場】VRC金杯(G3)スピリットサークルアニメ放送記念(L)",
+          "timeLabel": "21:10 - 23:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": true,
+          "races": []
+        }
+      ]
     },
     {
       "dateKey": "2027-01-11",
