@@ -1,7 +1,7 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2027-01-02T15:44:41.252Z",
-  "generatedAtLabel": "2027/01/03 00:44",
+  "generatedAt": "2027-01-02T16:44:40.535Z",
+  "generatedAtLabel": "2027/01/03 01:44",
   "timezone": "Asia/Tokyo",
   "refreshAfterSeconds": 3600,
   "officialWebUrl": "https://vra-proj.web.app/races",
@@ -2720,8 +2720,19 @@
       "weekday": "水",
       "isToday": false,
       "isPast": false,
-      "eventSummary": "22:00 - 23:00 定期交流会",
+      "eventSummary": "00:00 - 00:00 1月13日【山央競馬場】 ほか1件",
       "events": [
+        {
+          "calendarEventId": "",
+          "eventId": "20270113",
+          "title": "1月13日【山央競馬場】",
+          "timeLabel": "00:00 - 00:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": true,
+          "races": []
+        },
         {
           "calendarEventId": "69fihl96vgt1mvemka8kqjtigk@google.com",
           "eventId": "",
@@ -2754,8 +2765,19 @@
       "weekday": "金",
       "isToday": false,
       "isPast": false,
-      "eventSummary": "21:00 - 22:00 初心者向け交流会",
+      "eventSummary": "00:00 - 00:00 1月15日【山央競馬場】 ほか1件",
       "events": [
+        {
+          "calendarEventId": "",
+          "eventId": "20270115",
+          "title": "1月15日【山央競馬場】",
+          "timeLabel": "00:00 - 00:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": true,
+          "races": []
+        },
         {
           "calendarEventId": "014ino7fbmq8pa49q9erhlcgk2@google.com",
           "eventId": "",
@@ -2777,8 +2799,20 @@
       "weekday": "土",
       "isToday": false,
       "isPast": false,
-      "eventSummary": "予定なし",
-      "events": []
+      "eventSummary": "00:00 - 00:00 1月16日【山央競馬場】",
+      "events": [
+        {
+          "calendarEventId": "",
+          "eventId": "20270116",
+          "title": "1月16日【山央競馬場】",
+          "timeLabel": "00:00 - 00:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": true,
+          "races": []
+        }
+      ]
     },
     {
       "dateKey": "2027-01-17",
@@ -2788,8 +2822,31 @@
       "weekday": "日",
       "isToday": false,
       "isPast": false,
-      "eventSummary": "予定なし",
-      "events": []
+      "eventSummary": "00:00 - 00:00 1月17日【山央競馬場】VRC新春記念(G1) ほか1件",
+      "events": [
+        {
+          "calendarEventId": "",
+          "eventId": "20270117",
+          "title": "1月17日【山央競馬場】VRC新春記念(G1)",
+          "timeLabel": "00:00 - 00:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": true,
+          "races": []
+        },
+        {
+          "calendarEventId": "",
+          "eventId": "20270117_1",
+          "title": "1月17日【山央競馬場】",
+          "timeLabel": "00:00 - 00:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": true,
+          "races": []
+        }
+      ]
     },
     {
       "dateKey": "2027-01-18",
@@ -2821,8 +2878,19 @@
       "weekday": "水",
       "isToday": false,
       "isPast": false,
-      "eventSummary": "22:00 - 23:00 定期交流会",
+      "eventSummary": "00:00 - 00:00 1月20日【桜坂競馬場】 ほか1件",
       "events": [
+        {
+          "calendarEventId": "",
+          "eventId": "20270120",
+          "title": "1月20日【桜坂競馬場】",
+          "timeLabel": "00:00 - 00:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": true,
+          "races": []
+        },
         {
           "calendarEventId": "69fihl96vgt1mvemka8kqjtigk@google.com",
           "eventId": "",
@@ -2855,8 +2923,19 @@
       "weekday": "金",
       "isToday": false,
       "isPast": false,
-      "eventSummary": "21:00 - 22:00 初心者向け交流会",
+      "eventSummary": "00:00 - 00:00 1月22日【桜坂競馬場】 ほか1件",
       "events": [
+        {
+          "calendarEventId": "",
+          "eventId": "20270122",
+          "title": "1月22日【桜坂競馬場】",
+          "timeLabel": "00:00 - 00:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": true,
+          "races": []
+        },
         {
           "calendarEventId": "014ino7fbmq8pa49q9erhlcgk2@google.com",
           "eventId": "",
@@ -2878,8 +2957,20 @@
       "weekday": "土",
       "isToday": false,
       "isPast": false,
-      "eventSummary": "予定なし",
-      "events": []
+      "eventSummary": "00:00 - 00:00 1月23日【桜坂競馬場】",
+      "events": [
+        {
+          "calendarEventId": "",
+          "eventId": "20270123",
+          "title": "1月23日【桜坂競馬場】",
+          "timeLabel": "00:00 - 00:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": true,
+          "races": []
+        }
+      ]
     },
     {
       "dateKey": "2027-01-24",
@@ -2889,8 +2980,20 @@
       "weekday": "日",
       "isToday": false,
       "isPast": false,
-      "eventSummary": "予定なし",
-      "events": []
+      "eventSummary": "00:00 - 00:00 1月24日【桜坂競馬場】カプリコーンカップ(G2)10年に1度の大雪記念(L)",
+      "events": [
+        {
+          "calendarEventId": "",
+          "eventId": "20270124",
+          "title": "1月24日【桜坂競馬場】カプリコーンカップ(G2)10年に1度の大雪記念(L)",
+          "timeLabel": "00:00 - 00:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": true,
+          "races": []
+        }
+      ]
     },
     {
       "dateKey": "2027-01-25",
@@ -2922,8 +3025,19 @@
       "weekday": "水",
       "isToday": false,
       "isPast": false,
-      "eventSummary": "22:00 - 23:00 定期交流会",
+      "eventSummary": "00:00 - 00:00 1月27日【トンキョー競馬場】 ほか1件",
       "events": [
+        {
+          "calendarEventId": "",
+          "eventId": "20270127",
+          "title": "1月27日【トンキョー競馬場】",
+          "timeLabel": "00:00 - 00:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": true,
+          "races": []
+        },
         {
           "calendarEventId": "69fihl96vgt1mvemka8kqjtigk@google.com",
           "eventId": "",
@@ -2956,8 +3070,19 @@
       "weekday": "金",
       "isToday": false,
       "isPast": false,
-      "eventSummary": "21:00 - 22:00 初心者向け交流会",
+      "eventSummary": "00:00 - 00:00 1月29日【トンキョー競馬場】 ほか1件",
       "events": [
+        {
+          "calendarEventId": "",
+          "eventId": "20270129",
+          "title": "1月29日【トンキョー競馬場】",
+          "timeLabel": "00:00 - 00:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": true,
+          "races": []
+        },
         {
           "calendarEventId": "014ino7fbmq8pa49q9erhlcgk2@google.com",
           "eventId": "",
@@ -2990,8 +3115,31 @@
       "weekday": "日",
       "isToday": false,
       "isPast": false,
-      "eventSummary": "予定なし",
-      "events": []
+      "eventSummary": "00:00 - 00:00 1月31日【トンキョー競馬場】冬華賞(G1) ほか1件",
+      "events": [
+        {
+          "calendarEventId": "",
+          "eventId": "20270131",
+          "title": "1月31日【トンキョー競馬場】冬華賞(G1)",
+          "timeLabel": "00:00 - 00:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": true,
+          "races": []
+        },
+        {
+          "calendarEventId": "",
+          "eventId": "20270131_1",
+          "title": "1月31日【トンキョー競馬場】睦月賞(G2)雪月花特別(L)",
+          "timeLabel": "00:00 - 00:00",
+          "location": "",
+          "description": "",
+          "status": "",
+          "officialManaged": true,
+          "races": []
+        }
+      ]
     },
     {
       "dateKey": "2027-02-01",
